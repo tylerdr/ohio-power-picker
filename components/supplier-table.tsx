@@ -2,8 +2,8 @@
 
 import { useMemo, useState } from 'react';
 import { Supplier } from '@/lib/types';
-import { formatCurrency, formatRate } from '@/lib/utils';
-import { rateSnapshot } from '@/lib/rate-snapshot';
+import { formatRate } from '@/lib/utils';
+import { describeMonthlyDifference, monthlyRateDifference, rateSnapshot } from '@/lib/rate-snapshot';
 import { Button } from '@/components/ui/button';
 import { Label } from '@/components/ui/label';
 import {
@@ -21,12 +21,6 @@ type Props = {
   initialShowAll?: boolean;
   utility?: string;
 };
-
-const getYearlyDifference = (priceToCompare: number, supplier: Supplier, kwh: number) =>
-  (priceToCompare - supplier.ratePerKwh) * kwh * 12;
-
-const getDifferenceLabel = (value: number) =>
-  value >= 0 ? `${formatCurrency(value)}/yr below stored PTC` : `${formatCurrency(Math.abs(value))}/yr above stored PTC`;
 
 type SortKey = 'difference' | 'rate' | 'term' | 'type';
 
@@ -53,7 +47,7 @@ export default function SupplierTable({ suppliers, priceToCompare, estimatedKwh 
   const sortedSuppliers = useMemo(() => {
     const withDifferences = suppliers.map((supplier) => ({
       supplier,
-      yearlyDifference: getYearlyDifference(priceToCompare, supplier, estimatedKwh)
+      monthlyDifference: monthlyRateDifference(priceToCompare, supplier.ratePerKwh, estimatedKwh)
     }));
 
     const sorted = [...withDifferences].sort((a, b) => {
@@ -66,7 +60,7 @@ export default function SupplierTable({ suppliers, priceToCompare, estimatedKwh 
           return a.supplier.rateType.localeCompare(b.supplier.rateType);
         case 'difference':
         default:
-          return b.yearlyDifference - a.yearlyDifference;
+          return b.monthlyDifference - a.monthlyDifference;
       }
     });
 
@@ -85,7 +79,7 @@ export default function SupplierTable({ suppliers, priceToCompare, estimatedKwh 
           </h3>
           <p className="text-sm text-ink/70">{sortLabel}</p>
           <p className="mt-1 text-xs text-ink/50">
-            Supplier offers were scraped {rateSnapshot.supplierOffersLabel}. Verify current price, eligibility, fees, and terms before enrolling.
+            Supplier offers were scraped {rateSnapshot.supplierOffersLabel}. Differences use one month of assumed energy usage and exclude fees and delivery. Verify current price, eligibility, fees, and terms before enrolling.
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-3 text-xs text-ink/60">
@@ -114,8 +108,8 @@ export default function SupplierTable({ suppliers, priceToCompare, estimatedKwh 
 
       <div className="mt-6 grid gap-4 md:hidden">
         {visibleSuppliers.map((supplier) => {
-          const yearlyDifference = getYearlyDifference(priceToCompare, supplier, estimatedKwh);
-          const isBelowStoredBenchmark = yearlyDifference >= 0;
+          const monthlyDifference = monthlyRateDifference(priceToCompare, supplier.ratePerKwh, estimatedKwh);
+          const isBelowStoredBenchmark = monthlyDifference >= 0;
 
           return (
             <article key={supplier.id} className="rounded-2xl border border-sea/10 bg-white p-4">
@@ -125,7 +119,7 @@ export default function SupplierTable({ suppliers, priceToCompare, estimatedKwh 
                   <p className="text-xs text-ink/60">{supplier.termMonths} months · {supplier.rateType} · {supplier.renewablePercent}% renewable</p>
                 </div>
                 <span className={`rounded-full px-3 py-1 text-xs font-semibold ${isBelowStoredBenchmark ? 'bg-leaf/10 text-leaf' : 'bg-danger/10 text-danger'}`}>
-                  {getDifferenceLabel(yearlyDifference)}
+                  {describeMonthlyDifference(monthlyDifference)}
                 </span>
               </div>
               <div className="mt-3 flex items-center justify-between text-sm">
@@ -169,8 +163,8 @@ export default function SupplierTable({ suppliers, priceToCompare, estimatedKwh 
           </thead>
           <tbody className="divide-y divide-sea/10">
             {visibleSuppliers.map((supplier) => {
-              const yearlyDifference = getYearlyDifference(priceToCompare, supplier, estimatedKwh);
-              const isBelowStoredBenchmark = yearlyDifference >= 0;
+              const monthlyDifference = monthlyRateDifference(priceToCompare, supplier.ratePerKwh, estimatedKwh);
+              const isBelowStoredBenchmark = monthlyDifference >= 0;
               return (
                 <tr key={supplier.id} className="align-top">
                   <td className="py-4">
@@ -193,7 +187,7 @@ export default function SupplierTable({ suppliers, priceToCompare, estimatedKwh 
                   <td className="py-4 text-ink/70">{supplier.renewablePercent}%</td>
                   <td className="py-4 text-ink/70">${supplier.earlyTerminationFee}</td>
                   <td className={`py-4 font-semibold ${isBelowStoredBenchmark ? 'text-leaf' : 'text-danger'}`}>
-                    {getDifferenceLabel(yearlyDifference)}
+                    {describeMonthlyDifference(monthlyDifference)}
                   </td>
                   <td className="py-4">
                     <Button asChild size="sm" className="rounded-full bg-sea text-white hover:bg-leaf">

@@ -88,3 +88,24 @@ test('free page and report calculation execute while network calls are forbidden
   try { renderToStaticMarkup(React.createElement(Page)); assert.equal(GET(new Request('https://example.invalid/comparison-lab/report')).status,200); }
   finally { globalThis.fetch=original; }
 });
+
+test('archived short-term offers show one month of energy charges in cards and tables', () => {
+  const offers = JSON.parse(fs.readFileSync('data/suppliers.json', 'utf8'));
+  const offer = offers.find(row => row.name === 'APG&E - Fixed 3mo' &&
+    row.ratePerKwh === 0.0718 && row.utilityTerritories.includes('aep-ohio'));
+  assert.ok(offer, 'expected the archived three-month AEP Ohio example');
+  for (const component of ['top-picks', 'supplier-table']) {
+    const View = load(`components/${component}.tsx`).default;
+    for (const [priceToCompare, expected] of [
+      [0.1049, '$16.55 below stored PTC for one month'],
+      [offer.ratePerKwh, 'Equal to stored PTC for one month'],
+      [0.0700, '$0.90 above stored PTC for one month'],
+    ]) {
+      const html = renderToStaticMarkup(React.createElement(View, {
+        suppliers: [offer], priceToCompare, estimatedKwh: 500,
+      }));
+      assert.ok(html.includes(expected), `${component}: ${expected}`);
+      assert.doesNotMatch(html, /\/year|\/yr|Stored annual diff/i);
+    }
+  }
+});

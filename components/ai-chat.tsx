@@ -10,16 +10,15 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 
-const AVG_KWH = 900;
-
 type Props = {
+  estimatedKwh: number;
   utilityName: string;
   priceToCompare: number;
   suppliers: Supplier[];
   zip: string | null;
 };
 
-export default function AIChat({ utilityName, priceToCompare, suppliers, zip }: Props) {
+export default function AIChat({ estimatedKwh, utilityName, priceToCompare, suppliers, zip }: Props) {
   const context = useMemo(() => {
     const supplierLines = suppliers
       .map((supplier) => {
@@ -27,8 +26,8 @@ export default function AIChat({ utilityName, priceToCompare, suppliers, zip }: 
       })
       .join('\n');
 
-    return `DATA STATUS: archived screening context only. Supplier offers were scraped ${rateSnapshot.supplierOffersLabel}. The utility Price to Compare is a static repository value and has not been verified live. Do not represent any plan, rate, savings estimate, availability, or utility benchmark as current. Direct users to PUCO Apples to Apples and the supplier to verify current terms before enrollment.\nUtility: ${utilityName}\nZip: ${zip ?? 'unknown'}\nStored Price to Compare: ${formatRate(priceToCompare)}\nUsage assumption: ${AVG_KWH} kWh/month\nArchived suppliers:\n${supplierLines}`;
-  }, [suppliers, utilityName, priceToCompare, zip]);
+    return `DATA STATUS: archived screening context only. Supplier offers were scraped ${rateSnapshot.supplierOffersLabel}. The utility Price to Compare is a static repository value and has not been verified live. Do not represent any plan, rate, savings estimate, availability, or utility benchmark as current. Direct users to PUCO Apples to Apples and the supplier to verify current terms before enrollment.\nUtility: ${utilityName}\nZip: ${zip ?? 'unknown'}\nStored Price to Compare: ${formatRate(priceToCompare)}\nUsage assumption: ${estimatedKwh} kWh/month\nArchived suppliers:\n${supplierLines}`;
+  }, [estimatedKwh, suppliers, utilityName, priceToCompare, zip]);
 
   const { messages, input, handleInputChange, handleSubmit, isLoading, error } = useChat({
     api: '/api/chat',

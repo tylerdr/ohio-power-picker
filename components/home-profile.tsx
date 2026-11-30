@@ -28,13 +28,14 @@ const HOUSEHOLD_SIZES: { key: HouseholdSize; label: string; emoji: string; multi
 ];
 
 type Props = {
+  estimatedKwh: number;
   onEstimateChange: (kwh: number) => void;
 };
 
-export default function HomeProfile({ onEstimateChange }: Props) {
+export default function HomeProfile({ estimatedKwh, onEstimateChange }: Props) {
   const [homeSize, setHomeSize] = useState<HomeSize>('medium');
   const [heating, setHeating] = useState<HeatingType>('gas');
-  const [household, setHousehold] = useState<HouseholdSize>('medium');
+  const [household, setHousehold] = useState<HouseholdSize>('small');
 
   const calculate = useCallback(
     (h: HomeSize, ht: HeatingType, hs: HouseholdSize) => {
@@ -48,13 +49,6 @@ export default function HomeProfile({ onEstimateChange }: Props) {
     [onEstimateChange]
   );
 
-  const estimatedKwh = (() => {
-    const base = HOME_SIZES.find((s) => s.key === homeSize)!.kwh;
-    const heatMult = HEATING_TYPES.find((t) => t.key === heating)!.multiplier;
-    const houseMult = HOUSEHOLD_SIZES.find((s) => s.key === household)!.multiplier;
-    return Math.round(base * heatMult * houseMult);
-  })();
-
   return (
     <div className="rounded-3xl border border-white/60 bg-white/70 p-6 shadow-card backdrop-blur">
       <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
@@ -65,7 +59,7 @@ export default function HomeProfile({ onEstimateChange }: Props) {
           >
             Your Home Profile
           </h3>
-          <p className="text-sm text-ink/60">Tap to personalize your savings estimate</p>
+          <p className="text-sm text-ink/60">Adjust the monthly usage assumption</p>
         </div>
         <div className="mt-2 sm:mt-0 rounded-2xl bg-leaf/15 px-4 py-2 text-center">
           <p className="text-xs text-ink/60">Estimated usage</p>

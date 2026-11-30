@@ -1,8 +1,8 @@
 'use client';
 
 import { Supplier } from '@/lib/types';
-import { formatCurrency, formatRate } from '@/lib/utils';
-import { rateSnapshot } from '@/lib/rate-snapshot';
+import { formatCurrencyPrecise, formatRate } from '@/lib/utils';
+import { describeMonthlyDifference, monthlyRateDifference, rateSnapshot } from '@/lib/rate-snapshot';
 import { Button } from '@/components/ui/button';
 
 const getRiskScore = (supplier: Supplier) => {
@@ -33,45 +33,42 @@ const accents = [
   'border-l-sun'
 ];
 
-const pickLabels = ['Snapshot screen', 'Fixed-rate screen', 'Lowest stored rate'];
+const pickLabels = ['Snapshot screen', 'Fixed-rate screen', 'Lowest rate among remaining offers'];
 
-const buildWhy = (supplier: Supplier, yearlyDifference: number) => {
-  const differenceText = yearlyDifference > 0
-    ? `${formatCurrency(yearlyDifference)}/year below the stored utility benchmark at the selected usage`
-    : 'Not below the stored utility benchmark at the selected usage';
-
+const buildWhy = (supplier: Supplier) => {
   if (supplier.rateType === 'fixed' && supplier.renewablePercent >= 50) {
-    return `${differenceText}. Stored terms show a fixed rate with ${supplier.renewablePercent}% renewable content.`;
+    return `Stored terms show a fixed rate with ${supplier.renewablePercent}% renewable content.`;
   }
   if (supplier.rateType === 'fixed' && supplier.earlyTerminationFee === 0) {
-    return `${differenceText}. Stored terms show a fixed rate and no early termination fee.`;
+    return `Stored terms show a fixed rate and no early termination fee.`;
   }
   if (supplier.rateType === 'fixed') {
-    return `${differenceText}. Stored terms show a fixed rate; verify the current disclosure and renewal terms.`;
+    return `Stored terms show a fixed rate; verify the current disclosure and renewal terms.`;
   }
   if (supplier.rateType === 'variable') {
-    return `${differenceText}. Stored terms show a variable rate, which can change; verify the current price and formula before enrolling.`;
+    return `Stored terms show a variable rate, which can change; verify the current price and formula before enrolling.`;
   }
-  return `${differenceText}. Stored term: ${supplier.termMonths} months.`;
+  return `Stored term: ${supplier.termMonths} months.`;
 };
 
 function selectSnapshotPicks(suppliers: Supplier[], priceToCompare: number, estimatedKwh: number) {
   const withDifferences = suppliers.map((supplier) => ({
     supplier,
-    yearlyDifference: (priceToCompare - supplier.ratePerKwh) * estimatedKwh * 12,
+    monthlyDifference: monthlyRateDifference(priceToCompare, supplier.ratePerKwh, estimatedKwh),
     riskScore: getRiskScore(supplier)
   }));
 
   const screened = [...withDifferences]
     .sort((a, b) => {
-      const scoreA = a.yearlyDifference - a.riskScore * 40;
-      const scoreB = b.yearlyDifference - b.riskScore * 40;
+      // Express the existing $40 annual screening weight on the same monthly scale.
+      const scoreA = a.monthlyDifference - a.riskScore * (40 / 12);
+      const scoreB = b.monthlyDifference - b.riskScore * (40 / 12);
       return scoreB - scoreA;
     })[0];
 
   const fixed = [...withDifferences]
     .filter((item) => item.supplier.rateType === 'fixed' && item.supplier.id !== screened?.supplier.id)
-    .sort((a, b) => b.yearlyDifference - a.yearlyDifference)[0];
+    .sort((a, b) => b.monthlyDifference - a.monthlyDifference)[0];
 
   const usedIds = new Set([screened?.supplier.id, fixed?.supplier.id]);
   const lowestStoredRate = [...withDifferences]
@@ -100,16 +97,16 @@ export default function TopPicks({ suppliers, priceToCompare, estimatedKwh }: Pr
             Three plans worth re-checking
           </h2>
           <p className="mt-2 text-sm text-ink/70">
-            Based on {estimatedKwh.toLocaleString()} kWh/month, supplier data scraped {rateSnapshot.supplierOffersLabel}, and a stored utility benchmark. These are not live offers or enrollment recommendations.
+            Based on {estimatedKwh.toLocaleString()} kWh/month, supplier data scraped {rateSnapshot.supplierOffersLabel}, and a stored utility benchmark. One month of energy charges only. Fees, delivery charges and future rate changes are excluded.
           </p>
         </div>
       </div>
 
       <div className="grid gap-5 md:grid-cols-3">
         {picks.map((pick, index) => {
-          const { supplier, yearlyDifference, riskScore } = pick;
+          const { supplier, monthlyDifference, riskScore } = pick;
           const monthlySupplyCost = supplier.ratePerKwh * estimatedKwh;
-          const differencePositive = yearlyDifference >= 0;
+          const differencePositive = monthlyDifference >= 0;
 
           return (
             <article
@@ -137,19 +134,19 @@ export default function TopPicks({ suppliers, priceToCompare, estimatedKwh }: Pr
                   <p className="text-2xl font-bold text-ink">{formatRate(supplier.ratePerKwh)}</p>
                 </div>
                 <div>
-                  <p className="text-[11px] uppercase tracking-wider text-ink/40">Supply-only / mo</p>
-                  <p className="text-xl font-bold text-ink">{formatCurrency(monthlySupplyCost)}</p>
+                  <p className="text-[11px] uppercase tracking-wider text-ink/40">Energy charge / mo</p>
+                  <p className="text-xl font-bold text-ink">{formatCurrencyPrecise(monthlySupplyCost)}</p>
                 </div>
                 <div className="ml-auto text-right">
-                  <p className="text-[11px] uppercase tracking-wider text-ink/40">Stored annual diff.</p>
-                  <p className={`text-xl font-bold ${differencePositive ? 'text-leaf' : 'text-danger'}`}>
-                    {differencePositive ? `-${formatCurrency(yearlyDifference)}` : `+${formatCurrency(Math.abs(yearlyDifference))}`}
+                  <p className="text-[11px] uppercase tracking-wider text-ink/40">Rate difference</p>
+                  <p className={`text-sm font-bold ${differencePositive ? 'text-leaf' : 'text-danger'}`}>
+                    {describeMonthlyDifference(monthlyDifference)}
                   </p>
                 </div>
               </div>
 
               <p className="mt-4 text-sm leading-relaxed text-ink/60">
-                {buildWhy(supplier, yearlyDifference)}
+                {buildWhy(supplier)}
               </p>
 
               {supplier.earlyTerminationFee > 0 && (

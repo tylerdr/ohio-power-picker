@@ -34,12 +34,8 @@ export default function CompareContent({ utility, rawSuppliers, zip }: Props) {
   const suppliers = useMemo(() => {
     return rawSuppliers
       .filter((s) => s.termMonths > 0)
-      .map((supplier) => {
-        const yearlyDifference = (utility.priceToCompare - supplier.ratePerKwh) * estimatedKwh * 12;
-        return { ...supplier, yearlySavings: yearlyDifference };
-      })
-      .sort((a, b) => b.yearlySavings - a.yearlySavings);
-  }, [rawSuppliers, utility.priceToCompare, estimatedKwh]);
+      .sort((a, b) => a.ratePerKwh - b.ratePerKwh);
+  }, [rawSuppliers]);
 
   const handleEstimateChange = (kwh: number) => {
     setEstimatedKwh(kwh);
@@ -101,13 +97,18 @@ export default function CompareContent({ utility, rawSuppliers, zip }: Props) {
             </a>
           </div>
 
-          <Button asChild variant="outline">
-            <Link href="/comparison-lab?scenario=fees">Explore fees in a free fictional sample report</Link>
-          </Button>
+          <div className="flex flex-wrap gap-3">
+            <Button asChild variant="outline" className="h-auto max-w-full whitespace-normal">
+              <Link href="/comparison-lab?scenario=fees">Explore fees in a free fictional sample report</Link>
+            </Button>
+            <Button asChild variant="outline" className="h-auto max-w-full whitespace-normal">
+              <Link href="/comparison-lab?scenario=renewal">Explore a fictional plan with unknown renewal rates</Link>
+            </Button>
+          </div>
 
-          {!profileCollapsed && (
-            <HomeProfile onEstimateChange={handleEstimateChange} />
-          )}
+          <div hidden={profileCollapsed}>
+            <HomeProfile estimatedKwh={estimatedKwh} onEstimateChange={handleEstimateChange} />
+          </div>
           {profileCollapsed && (
             <div className="rounded-2xl border border-sea/10 bg-mist p-4 text-sm text-ink/70">
               Profile saved for this comparison. Tap "Edit home profile" to make changes.
@@ -155,6 +156,7 @@ export default function CompareContent({ utility, rawSuppliers, zip }: Props) {
                 </Button>
               </div>
               <AIChat
+                estimatedKwh={estimatedKwh}
                 utilityName={utility.name}
                 priceToCompare={utility.priceToCompare}
                 suppliers={suppliers}
