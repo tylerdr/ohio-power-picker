@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import HomeProfile from '@/components/home-profile';
 import SupplierTable from '@/components/supplier-table';
@@ -99,6 +100,10 @@ export default function CompareContent({ utility, rawSuppliers, zip }: Props) {
               Check current PUCO Apples to Apples offers →
             </a>
           </div>
+
+          <Button asChild variant="outline">
+            <Link href="/comparison-lab?scenario=fees">Explore fees in a free fictional sample report</Link>
+          </Button>
 
           {!profileCollapsed && (
             <HomeProfile onEstimateChange={handleEstimateChange} />

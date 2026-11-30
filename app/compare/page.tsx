@@ -9,11 +9,11 @@ import { utilityMap } from '@/lib/utilities';
 export default function ComparePage({
   searchParams
 }: {
-  searchParams?: { zip?: string; utility?: string };
+  searchParams?: { zip?: string | string[]; utility?: string | string[] };
 }) {
-  const zip = searchParams?.zip ? searchParams.zip.trim() : '';
-  const utilityId = searchParams?.utility ?? '';
-  const utility = utilityMap[utilityId];
+  const zip = typeof searchParams?.zip === 'string' ? searchParams.zip.trim() : '';
+  const utilityId = typeof searchParams?.utility === 'string' ? searchParams.utility : '';
+  const utility = Object.prototype.hasOwnProperty.call(utilityMap, utilityId) ? utilityMap[utilityId] : undefined;
 
   if (!utility) {
     return (
