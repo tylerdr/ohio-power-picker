@@ -1,0 +1,58 @@
+{
+  "id": "fictional-ohio-edison-referral-2026-10",
+  "scope": {
+    "territory": "Ohio Edison",
+    "customerClass": "residential",
+    "page": "Household analysis referral",
+    "buyerRole": "Brokerage operations lead"
+  },
+  "evidence": {
+    "reviewDate": "2026-11-30",
+    "periodStart": "2026-10-01",
+    "periodEnd": "2026-10-31",
+    "benchmark": {
+      "source": "B1 · simulated benchmark notice",
+      "checkedOn": "2026-11-15",
+      "effectiveFrom": "2026-10-01",
+      "effectiveTo": "2026-10-31",
+      "territory": "Ohio Edison",
+      "customerClass": "residential"
+    },
+    "offer": {
+      "source": "S1 · simulated supplier disclosure",
+      "checkedOn": "2026-11-15",
+      "effectiveFrom": "2026-10-01",
+      "effectiveTo": "2026-10-15",
+      "territory": "Ohio Edison",
+      "customerClass": "residential",
+      "eligibilityConfirmed": false,
+      "feesKnown": false,
+      "renewalKnown": false
+    },
+    "reuseAuthorized": false,
+    "maintenanceOwner": null
+  },
+  "cohort": {
+    "inquiryStart": "2026-10-01",
+    "inquiryEnd": "2026-10-31",
+    "deliveryCutoff": "2026-11-15",
+    "inquirySource": "C1 · fictional referral tally, unique qualifying inquiries",
+    "deliverySource": "C2 · fictional matched delivery tally, same inquiries and cutoff",
+    "attributedInquiries": 20,
+    "deliveredAnalyses": 5,
+    "unattributedInquiries": 8,
+    "sameCohortConfirmed": true
+  },
+  "seller": {
+    "laborMinutes": 300,
+    "loadedHourlyCost": 45,
+    "otherExpenses": 25
+  },
+  "buyer": {
+    "testCost": 300,
+    "contributionPerAdditionalAnalysis": null
+  },
+  "sensitivity": {
+    "contributionPerAdditionalAnalysis": 30
+  }
+}

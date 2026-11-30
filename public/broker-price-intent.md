@@ -8,6 +8,8 @@ For one Ohio utility territory, one referral page and one reporting period, the 
 2. Of the qualifying inquiries attributed to that page, how many received a completed analysis by your cutoff? Which records are missing?
 3. Does the evidence justify testing a change to that page, or should you address a measurement gap first?
 
+Before answering, see how a broker could use this assessment to decide whether to fund a referral-page test. [Download the fictional decision memo](https://ohioelectricityrates.com/referral-decision-sample.md).
+
 ## Record your decision
 
 Fill this out offline. Use roles and aggregate counts. Keep customer names, bills and contact details out of the worksheet.
