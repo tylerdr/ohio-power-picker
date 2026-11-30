@@ -79,6 +79,11 @@ export default function AboutPage({
             <p className="text-sm text-ink/70">For brokers evaluating a comparison or referral page, use the worksheet to check whether you can measure completed analyses from the same group of inquiries.</p>
             <Button asChild variant="outline" className="mt-3"><a href="/referral-measurement-worksheet.md" download>Download the referral measurement worksheet</a></Button>
           </div>
+          <div className="mt-6 border-t pt-4">
+            <h3 id="broker-price-intent" className="scroll-mt-24 text-lg font-semibold text-ink">Would your brokerage pay $500 for a referral-page assessment?</h3>
+            <p className="mt-2 text-sm text-ink/70">Comparison notes are free. The proposed one-time assessment would review one referral page in one Ohio utility territory over one reporting period. Use the worksheet offline to record your decision and what would change it.</p>
+            <Button asChild variant="outline" className="mt-3"><a href="/broker-price-intent.md" download>Download the broker decision worksheet</a></Button>
+          </div>
         </div>
       </section>
       <SiteFooter />

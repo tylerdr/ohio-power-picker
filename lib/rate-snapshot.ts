@@ -10,8 +10,15 @@ export const rateSnapshot = {
 export const rateSnapshotNotice =
   'Supplier offers shown here come from a PUCO-sourced snapshot scraped March 15, 2026. Utility Price to Compare values in this app are static repository values and are not verified live. Confirm the current utility benchmark, supplier rate, term, fees, and eligibility with PUCO and the supplier before enrolling.';
 
+// The archived rates and benchmarks are recorded in hundredths of a cent per kWh.
+const archivedRateUnits = (dollarsPerKwh: number) => Math.round(dollarsPerKwh * 10_000);
+
+export function monthlyEnergyCharge(rate: number, monthlyKwh: number) {
+  return archivedRateUnits(rate) * monthlyKwh / 10_000;
+}
+
 export function monthlyRateDifference(benchmark: number, rate: number, monthlyKwh: number) {
-  return (benchmark - rate) * monthlyKwh;
+  return (archivedRateUnits(benchmark) - archivedRateUnits(rate)) * monthlyKwh / 10_000;
 }
 
 export function describeMonthlyDifference(difference: number) {

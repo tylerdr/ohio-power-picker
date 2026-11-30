@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import ComparisonNotesDownload from '@/components/comparison-notes-download';
 import { Supplier } from '@/lib/types';
 import { formatRate } from '@/lib/utils';
 import { describeMonthlyDifference, monthlyRateDifference, rateSnapshot } from '@/lib/rate-snapshot';
@@ -19,14 +20,14 @@ type Props = {
   priceToCompare: number;
   estimatedKwh?: number;
   initialShowAll?: boolean;
-  utility?: string;
+  utility: string;
 };
 
 type SortKey = 'difference' | 'rate' | 'term' | 'type';
 
 const INITIAL_SHOW = 8;
 
-export default function SupplierTable({ suppliers, priceToCompare, estimatedKwh = 900, initialShowAll = false }: Props) {
+export default function SupplierTable({ suppliers, priceToCompare, estimatedKwh = 900, initialShowAll = false, utility }: Props) {
   const [sortKey, setSortKey] = useState<SortKey>('difference');
   const [showAll, setShowAll] = useState(initialShowAll);
 
@@ -142,6 +143,7 @@ export default function SupplierTable({ suppliers, priceToCompare, estimatedKwh 
                   Verify current offer at PUCO
                 </a>
               </Button>
+              <ComparisonNotesDownload supplier={supplier} utility={utility} priceToCompare={priceToCompare} estimatedKwh={estimatedKwh} />
             </article>
           );
         })}
@@ -195,6 +197,7 @@ export default function SupplierTable({ suppliers, priceToCompare, estimatedKwh 
                         Verify at PUCO
                       </a>
                     </Button>
+                    <ComparisonNotesDownload supplier={supplier} utility={utility} priceToCompare={priceToCompare} estimatedKwh={estimatedKwh} />
                   </td>
                 </tr>
               );

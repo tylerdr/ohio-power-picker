@@ -109,3 +109,19 @@ test('archived short-term offers show one month of energy charges in cards and t
     }
   }
 });
+
+test('saved archive notes carry the selected row, benchmark, usage, provenance and offline next steps', () => {
+  const { renderComparisonNotes } = load('lib/comparison-notes.ts');
+  const suppliers = load('lib/data.ts').getSuppliersForUtility('aep-ohio');
+  const utility = load('lib/utilities.ts').utilityMap['aep-ohio'];
+  const supplier = suppliers.find(row => row.ratePerKwh === 0.0718 && row.termMonths === 3 && row.name.includes('APG&E'));
+  assert.ok(supplier);
+  for (const [estimatedKwh, expected] of [[1000, '$33.10'], [500, '$16.55'], [650, '$21.52']]) {
+    const note = renderComparisonNotes({ supplier, utility: utility.name, priceToCompare: utility.priceToCompare, estimatedKwh });
+    for (const value of [supplier.id, 'AEP Ohio', 'March 15, 2026', '10.49¢/kWh', '7.18¢/kWh',
+      `${expected} below stored PTC for one month`, 'unverified effective dates', 'monthly fees', 'Stored early termination fee field:',
+      'energychoice.ohio.gov/ApplestoApples.aspx', '/comparison-lab?scenario=renewal', '/about#broker-price-intent']) {
+      assert.ok(note.includes(value), value);
+    }
+  }
+});

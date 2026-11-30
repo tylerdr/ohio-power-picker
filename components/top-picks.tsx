@@ -1,8 +1,9 @@
 'use client';
 
+import ComparisonNotesDownload from '@/components/comparison-notes-download';
 import { Supplier } from '@/lib/types';
 import { formatCurrencyPrecise, formatRate } from '@/lib/utils';
-import { describeMonthlyDifference, monthlyRateDifference, rateSnapshot } from '@/lib/rate-snapshot';
+import { describeMonthlyDifference, monthlyEnergyCharge, monthlyRateDifference, rateSnapshot } from '@/lib/rate-snapshot';
 import { Button } from '@/components/ui/button';
 
 const getRiskScore = (supplier: Supplier) => {
@@ -82,10 +83,10 @@ type Props = {
   suppliers: Supplier[];
   priceToCompare: number;
   estimatedKwh: number;
-  utility?: string;
+  utility: string;
 };
 
-export default function TopPicks({ suppliers, priceToCompare, estimatedKwh }: Props) {
+export default function TopPicks({ suppliers, priceToCompare, estimatedKwh, utility }: Props) {
   const picks = selectSnapshotPicks(suppliers, priceToCompare, estimatedKwh);
 
   return (
@@ -105,7 +106,7 @@ export default function TopPicks({ suppliers, priceToCompare, estimatedKwh }: Pr
       <div className="grid gap-5 md:grid-cols-3">
         {picks.map((pick, index) => {
           const { supplier, monthlyDifference, riskScore } = pick;
-          const monthlySupplyCost = supplier.ratePerKwh * estimatedKwh;
+          const monthlySupplyCost = monthlyEnergyCharge(supplier.ratePerKwh, estimatedKwh);
           const differencePositive = monthlyDifference >= 0;
 
           return (
@@ -160,6 +161,7 @@ export default function TopPicks({ suppliers, priceToCompare, estimatedKwh }: Pr
                   Verify current offer at PUCO
                 </a>
               </Button>
+              <ComparisonNotesDownload supplier={supplier} utility={utility} priceToCompare={priceToCompare} estimatedKwh={estimatedKwh} />
             </article>
           );
         })}
