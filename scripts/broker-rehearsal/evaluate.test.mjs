@@ -137,3 +137,24 @@ test('published fictional memo matches the offline rehearsal, with seller costs 
   assert.equal(costs.totalCost, 250);
   assert.equal(costs.atEightHourCeiling.totalCost, 385);
 });
+
+test('the decision worksheet labels the source dates and limits from the published fictional case', () => {
+  const worksheet = readFileSync(new URL('../../public/broker-price-intent.md', import.meta.url), 'utf8');
+  const sample = JSON.parse(readFileSync(new URL('./case.json', import.meta.url), 'utf8'));
+  const { evidence, cohort } = sample;
+  const result = assessCase(sample);
+
+  for (const record of [evidence.benchmark, evidence.offer]) {
+    const id = record.source.split(' · ')[0];
+    const rows = worksheet.split('\n').filter(line => line.startsWith(`| ${id} ·`));
+    assert.equal(rows.length, 1, id);
+    assert.ok(rows[0].includes(`| ${record.effectiveFrom} through ${record.effectiveTo} | ${record.checkedOn} |`), id);
+  }
+  assert.ok(worksheet.includes(`fictional decision date, **${evidence.reviewDate}**`));
+  assert.ok(result.cohort.available);
+  assert.ok(worksheet.includes(`${cohort.deliveredAnalyses} of ${cohort.attributedInquiries}`));
+  assert.equal(result.evidence.manualReady, false);
+  assert.equal(result.evidence.currentReady, false);
+  assert.match(worksheet, /full-October price and total cost unresolved/);
+  assert.match(worksheet, /https:\/\/ohioelectricityrates\.com\/referral-decision-sample\.md/);
+});
