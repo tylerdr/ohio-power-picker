@@ -110,7 +110,7 @@ export default function RateChart({ data, activeIndex, onActiveIndexChange }: Pr
           <div className="mt-1 flex flex-col gap-1">
             <span className="text-sun">Variable: {formatRate(activePoint.avgVariableRate)}</span>
             <span className="text-leaf">Fixed: {formatRate(activePoint.avgFixedRate)}</span>
-            <span className="text-ink/70">PTC: {formatRate(activePoint.avgPtcRate)}</span>
+            <span className="text-ink/70">Avg. benchmark: {formatRate(activePoint.avgPtcRate)}</span>
           </div>
         </div>
       )}
@@ -118,7 +118,7 @@ export default function RateChart({ data, activeIndex, onActiveIndexChange }: Pr
         viewBox={`0 0 ${width} ${height}`}
         className="h-64 w-full"
         role="img"
-        aria-label="Historical Ohio electricity rate chart"
+        aria-label="Fictional monthly electricity rates and average example utility benchmark"
         onPointerMove={handlePointerMove}
         onPointerLeave={handlePointerLeave}
         onPointerDown={handlePointerMove}
@@ -231,7 +231,7 @@ export default function RateChart({ data, activeIndex, onActiveIndexChange }: Pr
         </span>
         <span className="inline-flex items-center gap-2">
           <span className="h-2 w-8 rounded-full bg-ink/40" />
-          Price to Compare (PTC)
+          Average example utility benchmark
         </span>
       </div>
     </div>

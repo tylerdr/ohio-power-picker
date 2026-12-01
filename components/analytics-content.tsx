@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react';
 import RateChart from '@/components/rate-chart';
 import SeasonalChart from '@/components/seasonal-chart';
 import ScenarioCalculator from '@/components/scenario-calculator';
-import { formatCurrency, formatRate } from '@/lib/utils';
+import { formatRate } from '@/lib/utils';
 import type { HistoricalRate } from '@/lib/types';
 
 const monthLabels = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -66,63 +66,31 @@ export default function AnalyticsContent({ data }: Props) {
     );
   }, [chartData]);
 
-  const avgFixedRate = useMemo(
-    () => average(chartData.map((item) => item.avgFixedRate)),
-    [chartData]
-  );
-
-  const avgVariableRate = useMemo(
-    () => average(chartData.map((item) => item.avgVariableRate)),
-    [chartData]
-  );
-
-  const avgAnnualSavings = Math.max(0, (avgVariableRate - avgFixedRate) * 1000 * 12);
-
-  const scenarioUsage = 1000;
-  const scenarioFixedRate = 0.0649;
-  const scenarioVariableTotal = last12.reduce(
-    (sum, item) => sum + item.avgVariableRate * scenarioUsage,
-    0
-  );
-  const scenarioFixedTotal = scenarioFixedRate * scenarioUsage * last12.length;
-  const scenarioDiff = scenarioVariableTotal - scenarioFixedTotal;
-  const scenarioOutcome = scenarioDiff >= 0 ? 'cost' : 'saved';
-  const scenarioBadgeClass = scenarioDiff >= 0 ? 'bg-danger/10 text-danger' : 'bg-leaf/10 text-leaf';
-
-  const variableLinePoints = useMemo(() => {
-    if (last12.length === 0) return '';
-    const width = 160;
-    const height = 48;
-    const values = last12.map((item) => item.avgVariableRate);
-    const min = Math.min(...values);
-    const max = Math.max(...values);
-    const range = max - min || 1;
-    return values
-      .map((value, index) => {
-        const x = (index / (values.length - 1)) * width;
-        const y = height - ((value - min) / range) * height;
-        return `${x},${y}`;
-      })
-      .join(' ');
-  }, [last12]);
-
-  const fixedLinePoints = '0,24 160,24';
+  const archiveStart = formatMonthYear(chartData[0].period);
+  const archiveEnd = formatMonthYear(chartData[chartData.length - 1].period);
+  const exampleStart = formatMonthYear(last12[0].period);
 
   return (
     <>
       <section className="px-5 pt-10 md:px-10">
         <div className="mx-auto max-w-6xl">
           <div className="rounded-3xl border border-white/60 bg-white/70 p-8 shadow-card backdrop-blur">
-            <p className="text-xs uppercase tracking-[0.2em] text-ink/50">Rate Trends</p>
             <h1
-              className="mt-3 text-3xl font-semibold text-ink md:text-4xl"
+              className="text-3xl font-semibold text-ink md:text-4xl"
               style={{ fontFamily: 'var(--font-fraunces), serif' }}
             >
-              Ohio Electricity Rate History
+              Compare fixed and variable electricity rates
             </h1>
             <p className="mt-3 text-sm text-ink/70">
-              See how supplier rates and default utility pricing have moved over the last 3 years.
+              This fictional series covers {archiveStart} through {archiveEnd}. The archive gives no supplier verification date.
+              Current prices and contract terms are unknown.
             </p>
+            <a
+              href="https://github.com/tylerdr/ohio-power-picker/blob/e1fde0881875a4c63995af608250e6c71c384cf2/data/historical-rates.json"
+              className="mt-2 inline-block text-sm font-semibold text-sea underline"
+            >
+              View the archived example data
+            </a>
 
             <div className="mt-6 overflow-x-auto">
               <RateChart
@@ -138,121 +106,14 @@ export default function AnalyticsContent({ data }: Props) {
       <section className="px-5 pt-10 md:px-10">
         <div className="mx-auto max-w-6xl">
           <div className="rounded-3xl border border-white/60 bg-white/70 p-8 shadow-card backdrop-blur">
-            <p className="text-xs uppercase tracking-[0.2em] text-ink/50">Variable Rate Risk</p>
             <h2
-              className="mt-3 text-2xl font-semibold text-ink"
+              className="text-2xl font-semibold text-ink"
               style={{ fontFamily: 'var(--font-fraunces), serif' }}
             >
-              The Real Cost of Variable Rates
+              Compare energy charges over a fixed term
             </h2>
             <p className="mt-3 text-sm text-ink/70">
-              Variable plans can start low, but Ohio’s seasonal spikes add up fast. Here’s what the last 12
-              months actually looked like.
-            </p>
-
-            <div className="mt-6 grid gap-4 md:grid-cols-2">
-              <div className="rounded-2xl bg-sky/60 p-5">
-                <div className="flex items-center justify-between">
-                  <div>
-                    <p className="text-xs uppercase text-ink/60">Fixed Rate</p>
-                    <p className="mt-2 text-lg font-semibold text-ink">6.49¢/kWh</p>
-                    <p className="mt-1 text-sm text-ink/70">Predictable monthly bills.</p>
-                  </div>
-                  <svg viewBox="0 0 160 48" className="h-12 w-40">
-                    <polyline
-                      points={fixedLinePoints}
-                      fill="none"
-                      stroke="#1b8f5a"
-                      strokeWidth="3"
-                      strokeLinecap="round"
-                    />
-                  </svg>
-                </div>
-              </div>
-
-              <div className="rounded-2xl bg-sun/20 p-5">
-                <div className="flex items-center justify-between">
-                  <div>
-                    <p className="text-xs uppercase text-ink/60">Variable Rate</p>
-                    <p className="mt-2 text-lg font-semibold text-ink">Starts at 5.49¢/kWh</p>
-                    <p className="mt-1 text-sm text-ink/70">Spikes to 9-12¢ in peak months.</p>
-                  </div>
-                  <svg viewBox="0 0 160 48" className="h-12 w-40">
-                    <polyline
-                      points={variableLinePoints}
-                      fill="none"
-                      stroke="#f6c453"
-                      strokeWidth="3"
-                      strokeLinecap="round"
-                    />
-                  </svg>
-                </div>
-              </div>
-            </div>
-
-            <div className="mt-6 rounded-2xl bg-mist p-5">
-              <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-                <div>
-                  <p className="text-xs uppercase text-ink/60">12-month total at 1,000 kWh/mo</p>
-                  <div className="mt-2 flex flex-wrap gap-4 text-sm">
-                    <span className="rounded-full bg-white px-4 py-2 font-semibold text-ink">
-                      Fixed: {formatCurrency(scenarioFixedTotal)}
-                    </span>
-                    <span className="rounded-full bg-white px-4 py-2 font-semibold text-ink">
-                      Variable: {formatCurrency(scenarioVariableTotal)}
-                    </span>
-                  </div>
-                </div>
-                <div className={`rounded-2xl px-4 py-3 text-sm font-semibold ${scenarioBadgeClass}`}>
-                  Variable rates started cheaper but {scenarioOutcome} {formatCurrency(Math.abs(scenarioDiff))} over
-                  12 months.
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="px-5 pt-10 md:px-10">
-        <div className="mx-auto max-w-6xl">
-          <div className="rounded-3xl border border-white/60 bg-white/70 p-8 shadow-card backdrop-blur">
-            <p className="text-xs uppercase tracking-[0.2em] text-ink/50">Seasonal Pattern</p>
-            <h2
-              className="mt-3 text-2xl font-semibold text-ink"
-              style={{ fontFamily: 'var(--font-fraunces), serif' }}
-            >
-              When Rates Spike
-            </h2>
-            <p className="mt-3 text-sm text-ink/70">
-              Average variable supply rates by month, based on the last 48 months.
-            </p>
-
-            <div className="mt-6">
-              <SeasonalChart data={seasonalData} />
-            </div>
-
-            <div className="mt-6 rounded-2xl bg-sky/60 p-4 text-sm text-ink/70">
-              <p className="font-semibold text-ink">Peak months: January, February, July, August.</p>
-              <p className="mt-1">
-                Variable rates follow wholesale electricity prices, which spike during extreme weather.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="px-5 pt-10 md:px-10">
-        <div className="mx-auto max-w-6xl">
-          <div className="rounded-3xl border border-white/60 bg-white/70 p-8 shadow-card backdrop-blur">
-            <p className="text-xs uppercase tracking-[0.2em] text-ink/50">Scenario Calculator</p>
-            <h2
-              className="mt-3 text-2xl font-semibold text-ink"
-              style={{ fontFamily: 'var(--font-fraunces), serif' }}
-            >
-              What would YOU have paid?
-            </h2>
-            <p className="mt-3 text-sm text-ink/70">
-              Adjust your usage to see the last 12 months of costs on fixed vs variable plans.
+              Use the {exampleStart} through {archiveEnd} example to compare the same monthly usage over different fixed terms.
             </p>
 
             <div className="mt-6">
@@ -273,12 +134,31 @@ export default function AnalyticsContent({ data }: Props) {
       <section className="px-5 pt-10 md:px-10">
         <div className="mx-auto max-w-6xl">
           <div className="rounded-3xl border border-white/60 bg-white/70 p-8 shadow-card backdrop-blur">
-            <p className="text-xs uppercase tracking-[0.2em] text-ink/50">Key Insights</p>
             <h2
-              className="mt-3 text-2xl font-semibold text-ink"
+              className="text-2xl font-semibold text-ink"
               style={{ fontFamily: 'var(--font-fraunces), serif' }}
             >
-              What the data says
+              Monthly pattern in the example
+            </h2>
+            <p className="mt-3 text-sm text-ink/70">
+              Each bar averages the variable rate for that calendar month across {archiveStart} through {archiveEnd}.
+            </p>
+
+            <div className="mt-6">
+              <SeasonalChart data={seasonalData} />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="px-5 pt-10 md:px-10">
+        <div className="mx-auto max-w-6xl">
+          <div className="rounded-3xl border border-white/60 bg-white/70 p-8 shadow-card backdrop-blur">
+            <h2
+              className="text-2xl font-semibold text-ink"
+              style={{ fontFamily: 'var(--font-fraunces), serif' }}
+            >
+              Across the archived series
             </h2>
 
             <div className="mt-6 grid gap-4 sm:grid-cols-2">
@@ -287,29 +167,15 @@ export default function AnalyticsContent({ data }: Props) {
                 <p className="mt-2 text-2xl font-semibold text-ink">
                   {variableCheaperCount} out of {chartData.length} months
                 </p>
-                <p className="mt-1 text-sm text-ink/70">Variable rates were cheaper than fixed.</p>
+                <p className="mt-1 text-sm text-ink/70">The example variable rate was lower than the example fixed rate.</p>
               </div>
               <div className="rounded-2xl bg-sun/20 p-5">
-                <p className="text-xs uppercase text-ink/60">Highest spike</p>
+                <p className="text-xs uppercase text-ink/60">Highest example variable rate</p>
                 <p className="mt-2 text-2xl font-semibold text-ink">
                   {formatRate(highestVariable.avgVariableRate)}
                 </p>
                 <p className="mt-1 text-sm text-ink/70">
-                  Hit in {formatMonthYear(highestVariable.period)}.
-                </p>
-              </div>
-              <div className="rounded-2xl bg-leaf/10 p-5">
-                <p className="text-xs uppercase text-ink/60">Average savings</p>
-                <p className="mt-2 text-2xl font-semibold text-ink">
-                  {formatCurrency(avgAnnualSavings)} per year
-                </p>
-                <p className="mt-1 text-sm text-ink/70">Fixed rates beat variable on average.</p>
-              </div>
-              <div className="rounded-2xl bg-mist p-5">
-                <p className="text-xs uppercase text-ink/60">Default rate adoption</p>
-                <p className="mt-2 text-2xl font-semibold text-ink">62%</p>
-                <p className="mt-1 text-sm text-ink/70">
-                  Ohio homeowners still on the default utility rate.
+                  {formatMonthYear(highestVariable.period)}.
                 </p>
               </div>
             </div>

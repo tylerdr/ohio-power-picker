@@ -1,6 +1,6 @@
 # Ohio Power Picker backlog
 
-Updated November 30, 2026. No independent paid delivery, recurring customer or renewal is evidenced for Ohio. The commercial milestone is one independent Ohio broker paying for and accepting an assessment. A separate milestone is a buyer renewing a service that takes repeat work.
+Updated December 1, 2026. No independent paid delivery, recurring customer or renewal is evidenced for Ohio. The commercial milestone is one independent Ohio broker paying for and accepting an assessment. A separate milestone is a buyer renewing a service that takes repeat work.
 
 ## Buyer and evidence
 
@@ -20,6 +20,12 @@ The public About page offers a free worksheet. Its example counts 5 delivered an
 One $500 assessment at the eight-hour ceiling yields $62.50 per delivery hour before costs. At that ceiling, the break-even loaded hourly cost is ($500 minus actual fees, support costs and refunds) divided by eight. Actual labor cost and gross margin are unknown. One available pilot slot, if confirmed and sold, supports $500 gross one-time. Twenty full-price sales totaling $10,000 in one-time collections assume no refunds, exclude tax, and could require up to 160 delivery hours. Present demand and staffing do not support that volume. A past $500 sandbox invoice draft had zero paid. Track any future one-time cash separately from recurring revenue.
 
 For an **Ohio-only $10,000 MRR** target, the conditional customer count is $10,000 divided by the eventual contracted monthly price, rounded up. For a **combined $10,000 MRR** target, first subtract verified recurring revenue from the other products, floor the remaining gap at zero, then divide that gap by Ohio's contracted monthly price and round up. Ohio has no evidenced recurring price or renewal. A numeric customer target requires that price and a credible monthly delivery capacity. Include each active contract once and assign each receipt to one product. The cash figures above contribute zero to either MRR target.
+
+## December 1 product check
+
+- **Completed · Analytics.** The Home → Analytics path now shows the actual January 2022–December 2025 coverage of the fictional rate series and its missing supplier verification date. The calculator starts with a three-month fixed term. At 1,000 kWh/month, the January–March 2025 example gives $194.70 fixed and $284.50 variable and leaves the nine renewal months open. A full-year result requires an explicit 12-month term. Reproduce the arithmetic and initial page state with `node --test scripts/test-analytics-period.mjs`.
+- **Open · Buyer validation.** The product and fictional delivery rehearsal are available. The $500 assessment remains a one-time price hypothesis. The Tai product owner can advance the demand stage when an independent broker with purchasing authority supplies a decision on price, scope and attribution source. The PR #13 owner must then establish an operator, slot and private acceptance process. Count a sale only when a live settlement matches an accepted delivery. Assess recurring scale only after a paid renewal.
+- **Open · Editorial archive.** Some separately authored city rate guides still quote annual savings. Before treating a guide as current, the content owner must verify the coverage period and source date for each claim or replace it with a dated illustrative example.
 
 ## Completed
 
