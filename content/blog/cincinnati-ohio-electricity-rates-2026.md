@@ -31,11 +31,11 @@ The PTC covers generation and capacity charges only. Delivery, distribution, and
 
 Duke Energy Ohio's territory draws a competitive but somewhat smaller supplier pool than AEP Ohio's Columbus market. You'll typically find 60–90 active supplier plans in Duke Energy Ohio territory at a given time, compared to 130+ in AEP Ohio. That said, the best fixed-rate offers still price well below the 9.12¢ PTC.
 
-### Fixed-rate leaders for Cincinnati households
+### Comparing a fixed rate with a changing rate
 
-Fixed-rate plans in the **6.99–7.49¢/kWh range** represent the best value for most Cincinnati households. At 7.19¢ against a 9.12¢ PTC, a household using 1,000 kWh/month saves roughly **$19–25 per month** — or $230–$300 annually.
+In the [historical scenario calculator](/analytics), the fictional January–March 2025 example uses 1,000 kWh each month. At 6.49¢/kWh, three months of fixed-rate energy cost $194.70. The fictional variable rates for those same months total $284.50 in energy charges. The fixed option costs $89.80 less before fees, taxes and delivery.
 
-That's a smaller absolute savings than Columbus households can typically capture (where the PTC gap is wider), but it's still real money, and it compounds over a 12 or 24-month contract.
+The fixed rate expires after March. The renewal price for the remaining nine months is unknown, so the example cannot give a full-year total.
 
 Key terms to check on any fixed-rate plan:
 - **Contract length:** 6, 12, or 24 months are most common. Longer terms lock in rate certainty but increase exit risk.
@@ -57,17 +57,7 @@ Some Duke Energy Ohio suppliers offer 100% renewable electricity certificates (R
 
 ## Cincinnati vs. Other Ohio Markets
 
-Understanding where Cincinnati sits in Ohio's electricity landscape helps calibrate expectations:
-
-| City / Territory | Utility | Approx. PTC (early 2026) | Typical best supplier rate | Est. annual savings (1,000 kWh/mo) |
-|---|---|---|---|---|
-| Columbus | AEP Ohio | ~10.49¢ | 6.99–7.49¢ | $420–$540 |
-| Cleveland / Akron | Ohio Edison | ~9.95¢ | 6.99–7.49¢ | $294–$354 |
-| Toledo | Toledo Edison | ~10.11¢ | 6.99–7.49¢ | $313–$374 |
-| Cincinnati | Duke Energy Ohio | ~9.12¢ | 6.99–7.29¢ | $229–$277 |
-| Dayton | AES Ohio / DP&L | ~8.98¢ | 6.99–7.49¢ | $179–$239 |
-
-Cincinnati's savings opportunity is smaller in absolute terms than Columbus or Cleveland, but it remains well worth capturing — particularly for households with above-average electricity use (central air conditioning, electric water heaters, home offices).
+Use the utility named on your bill when comparing a Cincinnati offer. A benchmark in another territory may have a different price or effective date. To price a year, you would need both rates and your usage for every month, including the months after the fixed term ends.
 
 ---
 
@@ -161,9 +151,7 @@ The "rate" is the per-kWh price. The "effective rate" accounts for any fixed mon
 
 ## The Bottom Line for Cincinnati Electricity Shoppers
 
-Cincinnati sits in one of Ohio's more moderate-PTC markets, which means the savings opportunity is real but requires more careful math than in Columbus or Toledo. The best fixed-rate plans in Duke Energy Ohio territory — typically in the 6.99–7.29¢/kWh range — still outperform the default by enough to save most households $230–$300 per year.
-
-The strategy: benchmark against the current Duke Energy Ohio PTC (~9.12¢), target fixed-rate plans that clear the bar with clean contract terms, and re-shop before renewal. In a market with a tighter savings margin, contract quality matters more than anywhere else in Ohio.
+For a Cincinnati bill, match the supplier's written rate to the Duke Energy Ohio benchmark for the same dates. Count the kWh used during that period, include the applicable fees, and check the renewal terms before extending the comparison.
 
 Ready to compare? [See current Duke Energy Ohio supplier offers →](/compare?utility=duke-energy)
 

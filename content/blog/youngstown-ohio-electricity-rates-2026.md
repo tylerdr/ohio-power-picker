@@ -24,7 +24,7 @@ Your total bill also includes:
 - **Transmission charge** — federal grid costs (typically fixed)
 - Taxes and riders
 
-Most Youngstown households use **700–900 kWh/month**. At the PTC, that's roughly **$53–$77/month** in supply charges alone. Licensed suppliers often beat this by 1–3 cents/kWh — saving $7–$27 per month, or **$84–$324/year**.
+Use the kWh on your own bill for each month covered by both rates. Check the supplier disclosure for recurring fees and the date its price changes.
 
 ---
 
@@ -53,18 +53,9 @@ Several Ohio-licensed suppliers offer 100% renewable plans (wind/solar RECs) at 
 
 ---
 
-## How Much Can Youngstown Households Actually Save?
+## How to compare a short-term price
 
-Using PUCO's Apples to Apples data, competitive supplier rates frequently run **5.9–7.2 cents/kWh** during non-peak periods — compared to Ohio Edison's PTC closer to 7.8 cents. Example savings:
-
-| Monthly Usage | At Ohio Edison PTC (7.8¢) | At Competitive Supplier (6.5¢) | Monthly Savings |
-|---|---|---|---|
-| 600 kWh | $46.80 | $39.00 | **$7.80** |
-| 800 kWh | $62.40 | $52.00 | **$10.40** |
-| 1,000 kWh | $78.00 | $65.00 | **$13.00** |
-| 1,200 kWh | $93.60 | $78.00 | **$15.60** |
-
-Annual savings on an 800 kWh/month home: **~$124**.
+In the fictional example for January–March 2025, a household uses 1,000 kWh/month. At 6.49¢/kWh, its fixed energy charge is $64.90 each month, or **$194.70** for the term. The fictional variable charges total **$284.50** for those months, **$89.80** more. These figures exclude fees, delivery and taxes. The remaining nine months have no known fixed renewal rate, so the full-year difference is unknown. [See the month-by-month comparison](/analytics).
 
 ---
 
@@ -103,7 +94,7 @@ Many fixed contracts auto-renew at a **higher variable rate** if you don't cance
 Some suppliers advertise 5.9¢ for the first 3 months, then jump to 9.5¢ variable. Read the full contract disclosure before signing.
 
 ### 3. Ignoring the early termination fee
-An ETF of $150 on a 12-month contract eliminates 1–2 years of savings. Prefer plans with ETFs under $50 or zero.
+If a 12-month contract carries a $150 early termination fee, check when the fee applies and include it only if your scenario triggers it. Compare the amount with the difference over the months you would actually keep the plan.
 
 ### 4. Not re-shopping every 1–2 years
 The market changes. A great deal in 2024 may be average by 2026. Reshop when your contract nears expiration.
@@ -139,7 +130,7 @@ Contact PUCO at 1-800-686-PUCO (7826) or visit puco.ohio.gov.
 
 Ready to see what suppliers are offering in your area today? Enter your ZIP code on [ohioelectricityrates.com](https://ohioelectricityrates.com) to view licensed Ohio supplier plans sorted by rate.
 
-**The average Youngstown household saves $84–$300/year by switching from the default Ohio Edison rate.** It takes less than 10 minutes.
+Before deciding, compare the written rates for the same usage and dates. Leave months without a documented price open.
 
 ---
 

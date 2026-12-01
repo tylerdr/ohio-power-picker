@@ -39,15 +39,11 @@ Because Lorain falls inside Ohio Edison territory alongside Cleveland, Akron, an
 
 ## Best Supplier Rates for Lorain in 2026
 
-### Fixed-rate plans: the right move for most households
+### Comparing a fixed rate through its expiration date
 
-Fixed-rate supplier plans lock in your generation rate for a contract term — typically 6, 12, or 24 months. For Lorain households navigating Northeast Ohio winters, the rate certainty of a fixed plan outweighs the theoretical upside of variable pricing for most situations.
+Start with the last date the supplier guarantees in writing. If the utility benchmark expires earlier, stop the comparison there.
 
-The best fixed-rate plans in Ohio Edison territory in early 2026 are pricing in the **6.99–7.99¢/kWh range**. At 7.49¢/kWh against the 9.95¢ PTC:
-
-- 1,000 kWh/month household saves **~$25/month**
-- 1,200 kWh/month household saves **~$30/month**
-- Annual savings: **$300–$360**
+The fictional January–March 2025 calculator example uses 1,000 kWh/month. Three months at 6.49¢/kWh cost **$194.70** in fixed energy charges. The fictional variable charges add up to **$284.50** for the same usage, **$89.80** more. Fees, delivery and taxes are excluded. Without a renewal rate for the remaining nine months, the full-year total is unknown. [Compare the covered months](/analytics).
 
 Key terms to evaluate before signing any fixed-rate contract:
 - **Contract length:** 6, 12, or 24 months are most common. Longer terms lock in more certainty but increase exit cost if you move.
@@ -134,8 +130,6 @@ Ohio Edison does not charge a switching fee. Some suppliers charge an ETF if you
 
 ## Bottom Line for Lorain Households
 
-Ohio Edison's ~9.95¢/kWh PTC is one of the higher default rates in Ohio. The supplier market in Ohio Edison territory offers competitive plans in the 6.99–7.49¢/kWh range — a potential savings of $25–$30/month for an average household.
-
-Switching takes 15 minutes, changes nothing about your physical service, and can be reversed. For most Lorain residents using 900+ kWh/month, comparing the current market takes less time than it takes to recoup the savings by waiting.
+For your Lorain household, compare the usage on your bill with the written rates and fees covering the same months. Record when each rate expires so you know when to revisit the comparison.
 
 [Compare current Ohio Edison supplier rates →](/compare?utility=ohio-edison)

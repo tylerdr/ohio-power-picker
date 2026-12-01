@@ -273,6 +273,12 @@ export default function CityRatesPage({
             </table>
           </div>
 
+          {config.showTermCalculator && (
+            <Button asChild variant="link" className="mt-2 h-auto whitespace-normal px-0">
+              <Link href="/analytics#term-results">Compare a three-month term in the fictional calculator</Link>
+            </Button>
+          )}
+
           <div className="mt-6 grid gap-4 md:grid-cols-2">
             <div className="rounded-2xl bg-mist p-4 text-sm text-ink/80">
               <p className="font-semibold text-ink">Best green option</p>

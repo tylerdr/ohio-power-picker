@@ -17,7 +17,7 @@ Use the [Ohio comparison tool](/compare?utility=aes-ohio) to see current supplie
 
 Before you look at a single supplier plan, you need a number to beat. AES Ohio's **Price to Compare (PTC)** is the default generation rate you pay if you stay on the utility's standard offer. As of early 2026, AES Ohio's residential PTC is approximately **10.40¢/kWh** — one of the higher baseline rates among Ohio's major utilities.
 
-That elevated PTC actually works in Dayton residents' favor: the savings margin for switching is among the widest in Ohio. A good fixed-rate supplier plan can beat the AES Ohio PTC by 2.5–3.5¢/kWh, translating to meaningful annual savings for most households.
+Use the PTC that applies to the same billing dates as the supplier's written offer.
 
 PUCO requires AES Ohio to publish its current PTC on customer bills and on the utility's website. The PTC adjusts periodically, so always confirm the current figure before signing a supplier contract.
 
@@ -31,13 +31,9 @@ The PTC covers only the **generation and capacity** portion of your bill. Delive
 
 AES Ohio territory draws a solid pool of competing suppliers. At any given time you'll typically find 70–100 active supplier plans listed on PUCO's Apples-to-Apples comparison chart — fewer than AEP Ohio's Columbus market (130+), but enough to find genuine value.
 
-Because AES Ohio's PTC runs higher than Duke Energy Ohio's Cincinnati territory, the math on switching is clearer for Dayton households.
+### Comparing the priced months
 
-### Fixed-rate leaders for AES Ohio customers
-
-The best fixed-rate plans in the **7.25–7.99¢/kWh range** represent strong value for most AES Ohio customers. At 7.49¢ against a 10.40¢ PTC, a household using 1,000 kWh/month saves roughly **$29–$32 per month** — or $350–$385 per year.
-
-That's a larger absolute savings than what Cincinnati or Columbus households typically capture from the best available supplier plans, making the switch calculus among the most favorable anywhere in Ohio.
+For a fixed rate, check when the quoted price expires. Compare it with the alternative over those same billing months. The worked example below shows how variable costs can change even when monthly usage stays constant.
 
 Key terms to verify on any fixed-rate plan:
 - **Contract length:** 6, 12, or 24-month terms are most common. Longer terms protect you from rate increases but carry exit risk if you move.
@@ -118,20 +114,17 @@ Yes. If your name is on the AES Ohio account, you can switch suppliers. If your 
 
 ---
 
-## Dayton-Area Electricity Savings: Real Numbers
+## How the three-month energy charges add up
 
-Here's what the savings math looks like for typical AES Ohio households at the 10.40¢ PTC vs a 7.49¢ fixed-rate supplier plan:
+The [historical scenario calculator](/analytics) uses a fictional January–March 2025 example. It assumes 1,000 kWh each month and fixes the energy rate at 6.49¢/kWh for three months. It excludes fees, taxes and delivery.
 
-| Monthly Usage | AES Ohio Default Cost (10.40¢) | Supplier Cost (7.49¢) | Monthly Savings | Annual Savings |
-|---|---|---|---|---|
-| 600 kWh | $62.40 | $44.94 | **$17.46** | $209 |
-| 800 kWh | $83.20 | $59.92 | **$23.28** | $279 |
-| 1,000 kWh | $104.00 | $74.90 | **$29.10** | $349 |
-| 1,200 kWh | $124.80 | $89.88 | **$34.92** | $419 |
+- In January, variable energy at 10.80¢/kWh costs $108.00. Fixed energy costs $64.90.
+- In February, variable energy at 10.45¢/kWh costs $104.50. Fixed energy costs $64.90.
+- In March, variable energy at 7.20¢/kWh costs $72.00. Fixed energy costs $64.90.
 
-*(These figures reflect generation charges only. Delivery charges from AES Ohio are not affected by switching.)*
+The three-month totals are **$194.70 fixed** and **$284.50 variable**.
 
-Average Ohio residential electricity usage is approximately 900–1,000 kWh/month. At 1,000 kWh, the savings from finding the right supplier plan easily exceed $300/year — money that stays with your household rather than flowing to default generation margins.
+The fixed option costs $89.80 less in energy charges for those three months. Its renewal price is unknown for the remaining nine months, so April through December cannot be included in a full-year comparison.
 
 ---
 

@@ -14,16 +14,7 @@ Mansfield, Ohio — the seat of Richland County and home to the Ohio State Refor
 
 Ohio Edison's **Price to Compare (PTC)** for 2026 is approximately **9.95¢ per kWh**. That's the generation-only rate on your Ohio Edison bill if you've never switched suppliers.
 
-The PTC is the number to beat. Any licensed supplier below it saves you money on every kilowatt-hour you use.
-
-| Tier | Monthly Usage | Ohio Edison PTC Cost | Potential With Supplier |
-|------|--------------|----------------------|------------------------|
-| Low  | 700 kWh      | ~$69.65              | ~$56–$63               |
-| Avg  | 900 kWh      | ~$89.55              | ~$71–$80               |
-| High | 1,100 kWh    | ~$109.45             | ~$88–$99               |
-| Peak | 1,400 kWh    | ~$139.30             | ~$112–$126             |
-
-*Generation charges only. Delivery, transmission, and distribution charges remain with Ohio Edison regardless of which supplier you choose.*
+Use the benchmark shown on your own bill and verify its effective dates before comparing it with the written supplier rate. Multiply each rate by the same monthly kWh. Add any applicable fees to see whether the lower energy charge also means a lower supply cost.
 
 ## ZIP Codes Served in Richland County
 
@@ -66,7 +57,7 @@ Home size and age vary across Richland County. Here are typical monthly electric
 | Shelby / Bellville | Small-town homes, mixed ages | 750–1,000 kWh |
 | Rural Richland County | Farmhouses, older stock | 1,100–1,500 kWh |
 
-At 900 kWh/month, the typical Mansfield household stands to save **$90–$180/year** by switching to a competitive supplier below the PTC.
+Use the monthly usage on your own bill to compare energy charges over the supplier’s guaranteed term. The benchmark must cover the same dates.
 
 ## Seasonal Electricity Use in Mansfield
 
@@ -79,7 +70,7 @@ North-central Ohio winters are cold. Mansfield regularly sees January lows in th
 | Summer (Jun–Aug) | 900–1,200 kWh | $90–$119 |
 | Fall (Sep–Nov) | 700–1,000 kWh | $70–$100 |
 
-**A fixed-rate plan locks in your generation rate year-round** — including those expensive winter months. Variable plans can go higher when demand spikes.
+A fixed price covers winter usage only for the months included in the contract. Read the expiration date before estimating heating-season costs.
 
 ## How to Switch Electricity Suppliers in Mansfield
 
@@ -118,14 +109,14 @@ Check the first bill after switching to confirm the new supplier rate appears on
 
 ## Is Switching Worth It for Mansfield Residents?
 
-**Yes — the math is clear:**
+In the fictional January–March 2025 example, a household uses 1,000 kWh/month. Three months at a fixed 6.49¢/kWh cost **$194.70** in energy charges. The fictional variable rates total **$284.50** for the same usage, **$89.80** more. Fees, delivery and taxes are excluded. The renewal rate for the remaining nine months is unknown, so the full-year difference is unavailable. [See the monthly calculations](/analytics).
 
-- Ohio Edison's PTC (~9.95¢/kWh) is one of Ohio's highest
-- Multiple licensed suppliers offer fixed rates in the 7.5–9.0¢ range
-- At 900 kWh/month, a 1.5¢/kWh savings = $16.20/month, $194/year
+For your own comparison:
+
+- At 900 kWh, each 1.5¢/kWh difference changes one month’s energy charge by **$13.50** before fees.
 - No service interruption. Ohio Edison maintains your lines no matter who supplies your generation
 
-The only way to not save is to pick a supplier at or above the PTC — which is why comparing before enrolling matters.
+Check the benchmark and supplier effective dates and add any applicable fees before deciding whether to switch.
 
 ## Frequently Asked Questions
 
@@ -149,7 +140,7 @@ Rates change frequently. Fixed rates in Ohio Edison territory in early 2026 have
 
 ## Next Steps: Lower Your Mansfield Electricity Bill
 
-If you haven't compared rates recently, you're likely leaving $100–$200 on the table each year. Here's how to fix that:
+Gather your usage, benchmark dates and supplier terms before comparing:
 
 1. **[Compare Ohio Edison suppliers →](/compare?utility=ohio-edison)** Filter by your utility to see your options.
 2. **[Check our pricing guide →](/pricing)** Understand the plans, terms, and what to watch for.

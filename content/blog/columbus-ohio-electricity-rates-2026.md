@@ -31,13 +31,13 @@ The Price to Compare reflects generation and capacity charges — it does not in
 
 Within AEP Ohio's territory, the spread between the cheapest supplier and the most expensive is significant — we regularly see rates ranging from under 7¢/kWh to over 14¢/kWh. Here's how to read that landscape:
 
-### Fixed-rate leaders (Columbus metro)
+### How long does the fixed price last?
 
-Fixed-rate plans in the 6.99–7.99¢/kWh range are typically the best deals for Columbus homeowners who want budget certainty. At 7.18¢/kWh against a 10.49¢ PTC, the math works out to roughly **$25–40 per month in savings** for a household using 1,000 kWh/month.
+Compare the supplier’s written fixed term with the effective dates on the utility benchmark. Use only the months covered by both, and include any fees that apply to your usage.
 
-That's $300–$480 per year.
+For a worked example, the fictional calculator uses 1,000 kWh/month from January–March 2025. At 6.49¢/kWh, the fixed energy charge totals **$194.70**. The fictional variable rates total **$284.50**, a difference of **$89.80** over those three months. Both totals exclude fees, delivery and taxes. The fixed renewal rate is unknown for the remaining nine months, so the full-year difference is unavailable. [Explore the term calculator](/analytics).
 
-The catch: these plans come with 6, 12, or 24-month terms and sometimes include early termination fees (ETFs) between $50 and $150. If you're not planning to move, those terms are manageable. If you rent and might break a lease, factor in the ETF before committing to a 24-month contract.
+If you may move before the term ends, check how the supplier calculates its early termination fee.
 
 ### Variable-rate plans: proceed with caution
 

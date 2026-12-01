@@ -31,9 +31,9 @@ The PTC covers generation and capacity costs only. Delivery, distribution, and t
 
 Northeast Ohio's supplier market is competitive but slightly smaller than the Columbus/AEP Ohio market. You'll typically find 80–110 active plans in Ohio Edison territory at any given time, compared to 130+ in AEP Ohio territory. That said, the best plans still offer meaningful savings over the 9.95¢ default.
 
-### Fixed-rate sweet spot for Cleveland households
+### Comparing the months a fixed rate covers
 
-Fixed-rate plans in the **6.99–7.99¢/kWh range** consistently offer the best risk-adjusted value for Ohio Edison customers. At 7.49¢/kWh against the 9.95¢ PTC, a household using 1,000 kWh/month saves roughly **$25 per month** — or $300 annually.
+The [historical scenario calculator](/analytics) compares fictional rates for January–March 2025. At 1,000 kWh each month, a three-month fixed rate of 6.49¢/kWh totals $194.70. The fictional variable option costs $284.50 for the same usage. The $89.80 difference covers energy charges only, before fees, taxes and delivery. The renewal price is unknown for the remaining nine months, so a full year cannot be priced.
 
 Key terms to evaluate on any fixed-rate offer:
 - **Contract length:** 6, 12, or 24 months are common. Longer terms lock in more rate certainty but raise your exit cost.
@@ -64,7 +64,7 @@ Understanding where Cleveland sits relative to other Ohio cities helps calibrate
 | Dayton | AES Ohio / DP&L | ~8.98¢ | 6.99–7.49¢ |
 | Toledo | Toledo Edison (FirstEnergy) | ~10.11¢ | 6.99–7.49¢ |
 
-Cleveland's PTC is mid-range among Ohio utilities. The absolute savings opportunity is slightly smaller than Columbus (lower PTC to beat), but a quality fixed-rate plan still saves most Northeast Ohio households $200–$350 per year.
+The table gives a point of comparison for each territory. To estimate a cost difference, verify the effective dates of both prices and the usage during their overlap.
 
 ---
 
@@ -130,9 +130,7 @@ Ohio does allow suppliers to market door-to-door, but high-pressure or misleadin
 
 ## The Bottom Line for Cleveland Electricity Shoppers
 
-Cleveland households have a real savings opportunity in Ohio Edison territory — typically $200–$350 per year for a household switching from the default rate to a competitive fixed-rate plan. The market is smaller than Columbus but still active enough to find quality offers.
-
-The right approach: benchmark against the current PTC (~9.95¢), target fixed-rate plans in the 6.99–7.49¢ range, verify contract terms, and re-shop before each renewal.
+Start with the utility named on your bill. For each offer, record the monthly and exit fees, the guaranteed rate and the date it expires. If a renewal price is missing, end the comparison at that date.
 
 Ready to compare? [See current Ohio Edison supplier offers →](/compare?utility=ohio-edison)
 

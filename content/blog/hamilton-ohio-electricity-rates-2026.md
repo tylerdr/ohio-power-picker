@@ -9,7 +9,7 @@ Hamilton and Butler County in Southwest Ohio are served by **Duke Energy Ohio**,
 
 This guide covers how Hamilton electricity rates work in 2026, what Duke Energy Ohio's default rate currently is, and how to identify supplier plans that can genuinely beat it.
 
-Use the [Ohio comparison tool](/compare?utility=duke-energy) to see current supplier offers filtered to Duke Energy Ohio territory.
+If Duke Energy Ohio is the utility on your bill, you can review its archived supplier snapshot. [Open the Duke Energy Ohio comparison](/compare?utility=duke-energy).
 
 ---
 
@@ -33,13 +33,13 @@ For a typical Hamilton household, the delivery portion of the bill is approximat
 
 Duke Energy Ohio territory — which covers Hamilton, Middletown, Oxford, and most of Butler County — hosts a competitive supplier market through PUCO's certification program. At any given time, roughly 60–90 active plans are available to Duke Energy Ohio customers, though the market is smaller than the AEP Ohio (Columbus) market.
 
-### Fixed-rate plans: the best risk-adjusted choice for most households
+### Which months does the fixed rate cover?
 
-The most competitive fixed-rate plans available to Duke Energy Ohio customers in 2026 tend to cluster in the **6.25–7.25¢/kWh range** for standard residential plans. Against Duke Energy Ohio's PTC of approximately 8.25¢/kWh, a plan at 6.75¢/kWh saves roughly **$15 per month** for a household using 1,000 kWh — or $180 per year.
+A fixed rate covers the dates in the contract. In the fictional January–March 2025 example, 1,000 kWh per month at 6.49¢/kWh costs **$194.70** over three months. The modeled variable rates cost **$284.50** over the same period, or **$89.80** more before fees. The renewal rate for the remaining nine months is unknown. [Try the three-month comparison](/analytics).
 
 Key terms to scrutinize on any fixed-rate offer:
 
-- **Contract length:** 12-month terms are the most common in this market and balance rate certainty with flexibility. 24-month terms lock in more savings over time but carry a higher exit cost if your situation changes.
+- **Contract length:** Check the start and end dates of the stated rate. A longer contract can also mean an exit fee applies for longer.
 - **Early termination fee (ETF):** Typically $50–$150. If you rent or may relocate before the term ends, calculate whether the ETF would negate your savings before signing.
 - **Renewal behavior:** Some suppliers auto-renew at a new fixed rate; others convert you to a variable rate when the term expires without explicit notification. Read the renewal section of your contract before signing.
 - **Monthly service fees:** A few plans advertise a low per-kWh rate but add $5–$10/month in fixed charges. Calculate the effective all-in rate at your actual usage level — not just the headline per-kWh rate.
@@ -75,7 +75,7 @@ Understanding where Duke Energy Ohio's PTC sits relative to other utilities help
 | Toledo Edison | Toledo / NW Ohio | ~7.70¢/kWh | Moderate |
 | Ohio Power | Rural Southeast Ohio | ~7.50¢/kWh | Lower |
 
-Duke Energy Ohio's PTC is in the lower-to-moderate range among Ohio utilities, which means the per-kWh savings from switching are more modest than in Dayton or Columbus. But for the typical Hamilton household using 10,500–12,000 kWh annually, even a 1.5–2¢/kWh reduction still generates $160–$240 in real annual savings.
+To compare a supplier with the default service on your bill, line up the supplier rate and the applicable PTC for each month you want to price. Leave a month open if either rate is missing.
 
 ### Hamilton vs. Cincinnati: same utility, same opportunity
 
@@ -123,7 +123,7 @@ Note your contract end date and set a calendar reminder 60 days before expiratio
 
 Hamilton and the Butler County metro have a mix of older housing stock — especially in the city core — and newer suburban development in areas like West Chester Township and Liberty Township to the south. Older housing typically has lower insulation efficiency and higher per-household electricity usage. Newer suburban development tends to have higher square footage but better insulation. 
 
-On average, Duke Energy Ohio customers use approximately **10,500–12,000 kWh per year**, slightly below the Ohio statewide average of 11,500 kWh. Households with electric heat, electric water heaters, or electric vehicle charging may exceed this range substantially — making the per-kWh savings from switching more impactful.
+On average, Duke Energy Ohio customers use approximately **10,500–12,000 kWh per year**, slightly below the Ohio statewide average of 11,500 kWh. Households with electric heat, electric water heaters, or electric vehicle charging may exceed this range substantially. Use the kWh from bills within the contract term when comparing costs.
 
 ### Proximity to Dayton and the AES Ohio (DP&L) border
 
@@ -174,7 +174,7 @@ Yes. Duke Energy Ohio participates in Ohio's **Percentage of Income Payment Plan
 
 ## Ready to Compare Hamilton Supplier Rates?
 
-The [OhioElectricityRates comparison tool](/compare?utility=duke-energy) shows current rates from all PUCO-certified suppliers in Duke Energy Ohio territory. Filter by utility and enter your monthly usage to see estimated annual savings for each plan.
+Enter one month of usage to compare the March 15, 2026 supplier snapshot with the stored utility benchmark. The estimate excludes fees and delivery. [Compare the archived Duke Energy Ohio rates](/compare?utility=duke-energy).
 
 For broader context on Ohio electricity switching, see:
 - [How to switch electricity suppliers in Ohio](/blog/how-to-switch-electricity-suppliers-ohio)

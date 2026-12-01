@@ -9,7 +9,7 @@ Toledo and Northwest Ohio — including Sandusky, Findlay, Lima, Bowling Green, 
 
 This guide covers how Toledo electricity rates work in 2026, what Toledo Edison's current default rate is, and how to find supplier plans that can beat it.
 
-Use the [Ohio comparison tool](/compare?utility=toledo-edison) to see current supplier offers filtered to Toledo Edison territory.
+Use the March 15, 2026 snapshot to review supplier rates recorded for Toledo Edison. [Open the Toledo Edison comparison](/compare?utility=toledo-edison).
 
 ---
 
@@ -17,7 +17,7 @@ Use the [Ohio comparison tool](/compare?utility=toledo-edison) to see current su
 
 Before you evaluate a single supplier plan, you need a number to beat. Toledo Edison's **Price to Compare (PTC)** is the default generation rate you pay if you stay on the utility's standard offer. As of early 2026, Toledo Edison's residential PTC is approximately **7.50–8.00¢/kWh** — among the lower baseline rates among Ohio's six major utilities.
 
-Because the PTC is lower than utilities like AES Ohio (Dayton) or Ohio Edison (Cleveland), the absolute savings from switching are more modest per kilowatt-hour. But Northwest Ohio has the same cold winters and warm, humid summers as the rest of the state, which means annual usage is substantial — typically 10,000–12,000 kWh for a typical household — so even a 1.5–2¢/kWh saving still translates to $150–$240 per year.
+Compare the benchmark and supplier terms for the same dates. Use the kWh from each covered month so that winter heating or summer cooling loads count in the months you actually used the energy.
 
 PUCO requires Toledo Edison to publish its current PTC on customer bills and the utility's website. The PTC can adjust quarterly, so always confirm the current rate before signing a supplier contract.
 
@@ -31,13 +31,13 @@ The PTC covers only the **generation and capacity** portion of your bill. Delive
 
 Toledo Edison territory typically hosts 80–110 active supplier plans on PUCO's Apples-to-Apples comparison chart. Given the lower starting PTC, the best opportunities are suppliers who can beat the Toledo Edison rate by at least 1.5¢/kWh — enough to justify a contract commitment.
 
-### Fixed-rate leaders for Toledo Edison customers
+### How to compare a short fixed term
 
-The most competitive fixed-rate plans available to Toledo Edison customers tend to cluster in the **5.75–6.75¢/kWh range** for standard residential plans. Against a Toledo Edison PTC of approximately 7.70¢, a plan at 6.00¢/kWh saves roughly **$17–$20 per month** for a household using 1,000 kWh — or $200–$240 per year.
+The fictional January–March 2025 comparison uses 1,000 kWh per month. A three-month fixed rate of 6.49¢/kWh totals **$194.70** in energy charges. The variable example totals **$284.50**, or **$89.80** more before fees. A full-year difference is unknown because the remaining nine months have no fixed renewal rate. [Compare the selected term](/analytics).
 
 Key terms to scrutinize on any fixed-rate plan:
 
-- **Contract length:** 12-month terms are most common and balance rate certainty with flexibility. 24-month terms lock in savings longer but carry more exit risk if rates drop further.
+- **Contract length:** Check how many months the quoted rate covers and what it costs to leave the contract early.
 - **Early termination fee (ETF):** Typically $50–$150. If you rent or may move before the term ends, calculate the ETF break-even before signing.
 - **Renewal behavior:** Some suppliers auto-renew at a new fixed rate; others convert you to a variable rate when the term expires. Know your plan's renewal default before you sign.
 - **Monthly service fees:** Some plans advertise a low per-kWh rate but add a $5–$10/month service charge. Calculate the effective all-in rate at your actual usage level, not the advertised per-kWh headline.
@@ -95,7 +95,7 @@ Knowing where Toledo Edison's PTC falls relative to other Ohio utilities helps c
 | **Toledo Edison** | **Toledo / NW Ohio** | **~7.70¢/kWh** | **Moderate** |
 | Ohio Power | Rural Southeast Ohio | ~7.50¢/kWh | Lower |
 
-Toledo Edison's lower PTC means switching to the best available supplier typically yields more modest per-kWh savings than in Dayton or Cleveland. But the savings are still real, and for households with higher-than-average usage — electric heat, electric water heaters, EV charging — the annual total is meaningful.
+A difference between utility benchmarks alone cannot price a supplier contract. If you use electric heat or charge an EV, use the monthly meter readings from your own bill when comparing the covered months.
 
 For the full Ohio utility rate comparison, see our [Ohio electricity rate plans guide](/blog/ohio-electricity-rate-plans-comparison-2026).
 
@@ -145,8 +145,6 @@ A few factors are particularly relevant for Toledo Edison customers when evaluat
 ### Lake Erie effect on demand and pricing
 
 Toledo's proximity to Lake Erie creates weather patterns that affect electricity demand differently than inland Ohio cities. Lake-effect moderation means slightly milder winters than Columbus or Cincinnati, which can reduce heating demand. But summer humidity from the lake is real, and cooling loads during July and August are comparable to the rest of Ohio.
-
-Overall, Toledo Edison customers tend to have moderate-to-high annual electricity usage, making switching worthwhile even with the lower base PTC.
 
 ### Industrial pricing spillover
 
@@ -198,7 +196,7 @@ Toledo Edison offers the **Percentage of Income Payment Plan (PIPP Plus)** for i
 
 ## Ready to Compare Toledo Edison Suppliers?
 
-The [OhioElectricityRates comparison tool](/compare?utility=toledo-edison) shows current rates from all PUCO-certified suppliers in Toledo Edison territory, filtered by your utility. Enter your usage level to see estimated annual savings for each plan.
+Enter one month of usage to compare archived supplier rates with the stored Toledo Edison benchmark. The estimate covers energy charges and excludes fees and delivery. [Compare the archived Toledo Edison rates](/compare?utility=toledo-edison).
 
 For broader context on Ohio electricity switching, see:
 - [How to switch electricity suppliers in Ohio](/blog/how-to-switch-electricity-suppliers-ohio)

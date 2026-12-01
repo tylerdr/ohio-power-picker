@@ -7,8 +7,12 @@ export type CityPageConfig = {
   pageTitle: string;
   metaDescription: string;
   intro: string;
+  showTermCalculator?: boolean;
   faq: Array<{ question: string; answer: string }>;
 };
+
+const threeMonthExample =
+  'In the fictional January–March 2025 calculator example, using 1,000 kWh each month costs $194.70 at a fixed 6.49¢/kWh or $284.50 at the example’s variable rates over those three months. These energy charges exclude fees, delivery and taxes. The difference over the term is $89.80. The fixed renewal rate for the remaining nine months is unknown.';
 
 export const cityPageConfigs: CityPageConfig[] = [
   // ── AEP Ohio territory ──────────────────────────────────────────────
@@ -509,6 +513,7 @@ export const cityPageConfigs: CityPageConfig[] = [
   },
   {
     slug: 'mason',
+    showTermCalculator: true,
     cityName: 'Mason',
     utilityId: 'duke-energy',
     county: 'Warren',
@@ -527,7 +532,7 @@ export const cityPageConfigs: CityPageConfig[] = [
       {
         question: 'How much can Mason households save by switching suppliers?',
         answer:
-          'Savings depend on your usage and the difference between your current rate and the best available offer. Even a small per-kWh difference adds up over a 12-month contract.',
+          threeMonthExample,
       },
       {
         question: 'What happens if my supplier goes out of business in Mason?',
@@ -683,6 +688,7 @@ export const cityPageConfigs: CityPageConfig[] = [
   },
   {
     slug: 'milford',
+    showTermCalculator: true,
     cityName: 'Milford',
     utilityId: 'duke-energy',
     county: 'Clermont',
@@ -691,7 +697,7 @@ export const cityPageConfigs: CityPageConfig[] = [
     metaDescription:
       'Compare electricity suppliers and rates for Milford, Ohio. Find the best deal on your electric bill with Duke Energy Ohio territory options.',
     intro:
-      'Milford, a small city in Clermont County, is part of Duke Energy Ohio\'s delivery territory. Even in a community this size, residents have full access to Ohio\'s deregulated electricity market. Comparing supplier offers can be especially impactful for smaller households looking to trim monthly expenses, as even modest per-kWh savings accumulate over the course of a year.',
+      `Milford is in Clermont County in Duke Energy Ohio’s delivery territory. The archived table includes a three-month fixed offer. ${threeMonthExample}`,
     faq: [
       {
         question: 'Is Milford large enough to have competitive supplier options?',
@@ -1122,6 +1128,7 @@ export const cityPageConfigs: CityPageConfig[] = [
   },
   {
     slug: 'vandalia',
+    showTermCalculator: true,
     cityName: 'Vandalia',
     utilityId: 'aes-ohio',
     county: 'Montgomery',
@@ -1130,7 +1137,7 @@ export const cityPageConfigs: CityPageConfig[] = [
     metaDescription:
       'Compare electricity suppliers and rates for Vandalia, Ohio. Find the best deal on your electric bill with AES Ohio territory options.',
     intro:
-      'Vandalia is a small city in Montgomery County near the Dayton International Airport, served by AES Ohio for electricity delivery. Though compact in size, Vandalia residents have access to the full range of competitive suppliers available across the AES Ohio territory. A quick comparison of available rates can help households identify savings that add up over the course of a year.',
+      'Vandalia is in Montgomery County near Dayton International Airport, in AES Ohio’s delivery territory. The archived table includes one-month variable and three-month fixed offers. Check when each price expires and what fees apply before comparing it with your bill.',
     faq: [
       {
         question: 'Is Vandalia too small for competitive electricity options?',
@@ -1140,7 +1147,7 @@ export const cityPageConfigs: CityPageConfig[] = [
       {
         question: 'How much could a Vandalia household save by switching?',
         answer:
-          'Savings depend on the difference between your current rate and the best available offer, multiplied by your monthly usage. Even a small per-kWh difference is meaningful over 12 months.',
+          threeMonthExample,
       },
       {
         question: 'Does Vandalia participate in any electricity aggregation?',
@@ -1619,6 +1626,7 @@ export const cityPageConfigs: CityPageConfig[] = [
   },
   {
     slug: 'euclid',
+    showTermCalculator: true,
     cityName: 'Euclid',
     utilityId: 'illuminating',
     county: 'Cuyahoga',
@@ -1627,7 +1635,7 @@ export const cityPageConfigs: CityPageConfig[] = [
     metaDescription:
       'Compare electricity suppliers and rates for Euclid, Ohio. Find the best deal on your electric bill with The Illuminating Company territory options.',
     intro:
-      'Euclid, a lakefront suburb east of Cleveland in Cuyahoga County, is part of The Illuminating Company\'s service territory. The city\'s compact residential neighborhoods and mix of housing types mean electricity usage can vary, but all residents have equal access to competitive supplier offers. Taking a few minutes to compare rates can yield savings that accumulate meaningfully over a 12-month contract.',
+      `Euclid is a lakefront suburb east of Cleveland in The Illuminating Company’s territory. A three-month fixed rate covers only part of a year. ${threeMonthExample}`,
     faq: [
       {
         question: 'Does Euclid have the same electricity suppliers as Cleveland?',
@@ -1706,6 +1714,7 @@ export const cityPageConfigs: CityPageConfig[] = [
   },
   {
     slug: 'strongsville',
+    showTermCalculator: true,
     cityName: 'Strongsville',
     utilityId: 'illuminating',
     county: 'Cuyahoga',
@@ -1724,7 +1733,7 @@ export const cityPageConfigs: CityPageConfig[] = [
       {
         question: 'How much can a Strongsville household save by switching?',
         answer:
-          'Savings vary by usage and rate difference. A home using 1,000 kWh per month that saves 1 cent per kWh would save about $120 per year.',
+          `A 1¢/kWh difference on 1,000 kWh changes one month’s energy charge by $10 before fees. For a longer comparison, check how many months the rate covers. ${threeMonthExample}`,
       },
       {
         question: 'Can Strongsville residents with backup generators still switch suppliers?',

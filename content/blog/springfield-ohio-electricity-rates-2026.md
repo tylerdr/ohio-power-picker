@@ -14,16 +14,7 @@ Springfield, Ohio — the seat of Clark County and home to Wittenberg University
 
 AEP Ohio's **Price to Compare (PTC)** for 2026 is approximately **8.70¢ per kWh**. That's the generation-only charge on your AEP Ohio bill if you haven't switched to a competitive supplier.
 
-The PTC is your benchmark — any licensed supplier offering less saves you money on the electricity you use.
-
-| Tier | Monthly Usage | AEP Ohio PTC Cost | Potential With Supplier |
-|------|--------------|-------------------|------------------------|
-| Low  | 700 kWh      | ~$60.90           | ~$49–$56               |
-| Avg  | 900 kWh      | ~$78.30           | ~$63–$72               |
-| High | 1,100 kWh    | ~$95.70           | ~$77–$88               |
-| Peak | 1,400 kWh    | ~$121.80          | ~$98–$112              |
-
-*Generation charges only. Delivery, transmission, and distribution charges remain with AEP Ohio regardless of supplier.*
+Use the benchmark shown on your own bill and verify its effective dates before comparing it with the written supplier rate. Multiply each rate by the same monthly kWh. Add any applicable fees to see whether the lower energy charge also means a lower supply cost.
 
 ## ZIP Codes Served in Clark County
 
@@ -68,7 +59,7 @@ Electricity use varies across Clark County based on housing stock and household 
 | Yellow Springs (45387) | Smaller village, eco-conscious mix | 750–950 kWh |
 | Rural Clark County | Larger lots, older structures | 1,100–1,500 kWh |
 
-At 900 kWh/month, the average Springfield household can save **$75–$150/year** by switching to a competitive supplier pricing below the AEP Ohio PTC.
+Use your own monthly meter readings for the months a supplier’s written price and the utility benchmark both cover. A neighborhood usage range alone cannot establish how much you would pay.
 
 ## How to Switch Electricity Suppliers in Springfield
 
@@ -95,15 +86,15 @@ After 1–2 billing cycles, verify the generation charge on your AEP Ohio bill r
 
 ## Is Switching Worth It for Springfield Residents?
 
-**Yes — here's the case:**
+Before deciding, check how the offer would work for your household.
 
-1. **Licensed suppliers regularly beat the PTC.** Competitive suppliers exist specifically to price below utility defaults.
+1. **Check both effective dates.** Match the supplier’s guaranteed term to the benchmark on your utility bill.
 2. **No service disruption.** AEP Ohio still maintains your lines and handles any outage.
 3. **Shopping is free.** You only commit when you enroll — comparing costs nothing.
 4. **Fixed rates provide stability.** Ohio winters and summers push demand (and variable rates) higher. A fixed plan hedges against spikes.
 5. **Short-term contracts are available.** You're not locked in forever — many plans run 3–6 months.
 
-The Clark County resident at 900 kWh/month stands to save **$6–$12/month** — up to **$150/year** — with the right supplier.
+Consider a fictional three-month contract from January–March 2025. At 1,000 kWh/month, the 6.49¢/kWh fixed energy charges total **$194.70**. The fictional variable rates cost **$284.50**, or **$89.80** more for those three months. Fees, delivery and taxes are excluded. The renewal rate for the remaining nine months is unknown, so a full-year comparison is unavailable. [Try the term calculator](/analytics).
 
 ## Frequently Asked Questions
 
@@ -127,7 +118,7 @@ Yes. Yellow Springs (45387) is in AEP Ohio's service territory. Residents there 
 
 ## Next Steps: Save on Your Springfield Electricity Bill
 
-If you haven't compared rates in the past year, you're likely leaving money on the table. Here's what to do:
+Have your recent bill and written contract handy when you compare:
 
 1. **[Compare AEP Ohio suppliers →](/compare?utility=aep-ohio)** Filter options by your utility and ZIP code.
 2. **[Check our pricing guide →](/pricing)** Understand plan types and what to look for.

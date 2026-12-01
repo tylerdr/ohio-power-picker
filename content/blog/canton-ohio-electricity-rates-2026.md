@@ -66,7 +66,7 @@ Electricity use varies significantly across Stark County. Here are typical month
 | Alliance (44601) | Smaller homes, working-class | 750–950 kWh |
 | Rural Stark County | Larger lots, older structures | 1,100–1,500 kWh |
 
-If your home uses more than 1,000 kWh/month, switching suppliers can put **$15–$25 back in your pocket every month** — $180–$300/year.
+For a short contract, compare the months the rate covers. In the fictional January–March 2025 example, a household uses 1,000 kWh each month. The 6.49¢/kWh fixed rate totals **$194.70** for three months. The modeled variable rates total **$284.50**, a difference of **$89.80** in energy charges before fees, delivery and taxes. The fixed renewal rate for the remaining nine months is unknown. [Try the three-month comparison](/analytics).
 
 ## How to Switch Electricity Suppliers in Canton
 
@@ -93,14 +93,14 @@ After 1–2 billing cycles, confirm you're seeing the new generation rate from y
 
 ## Is Switching Worth It for Canton Residents?
 
-**Yes — here's why:**
+Check these points before deciding:
 
 1. **Ohio Edison's PTC is one of Ohio's highest.** You're paying a premium if you haven't shopped.
 2. **No service interruption.** Ohio Edison still maintains your lines and handles outages.
 3. **No penalty for comparison.** Shopping is free. You only commit when you enroll.
 4. **Fixed-rate plans protect against spikes.** Summer and winter demand in Northeast Ohio can push variable rates higher.
 
-The average Canton household at 900 kWh/month stands to save **$90–$180/year** by switching to a competitive supplier with a rate below the PTC.
+Use the kWh on your own bills and compare supply charges over the dates both rates cover. Add any monthly and early termination fees that apply to your contract.
 
 ## Frequently Asked Questions
 
@@ -124,7 +124,7 @@ Yes — all residential customers in Ohio Edison's Stark County service territor
 
 ## Next Steps: Save on Your Canton Electricity Bill
 
-If you haven't compared rates since moving in — or if it's been more than 12 months since your last switch — you're likely overpaying. Here's what to do:
+If your current term is ending, check the renewal notice and the dates of any offer you are considering.
 
 1. **[Compare Ohio Edison suppliers →](/compare?utility=ohio-edison)** See your options filtered by utility.
 2. **[Check our pricing guide →](/pricing)** Understand plan types and what to look for.

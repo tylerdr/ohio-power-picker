@@ -36,15 +36,15 @@ Summit County's mix of older housing stock and variable weather creates meaningf
 - **Average household usage:** 900–1,100 kWh/month
 - **Winter peaks:** December–February heating loads frequently push monthly usage above 1,200 kWh
 - **Summer peaks:** July–August cooling loads add 15–20% above the baseline average
-- **Savings potential:** At a 2.0¢/kWh spread against Ohio Edison's PTC, a 1,000 kWh/month household saves ~$240/year
+- **Effect of usage:** At 1,000 kWh, a 2¢/kWh rate difference changes one month's energy charge by $20 before fees.
 
 ---
 
 ## Best Supplier Rates for Akron in 2026
 
-### Fixed-rate plans: the core value play
+### How long is the fixed rate available?
 
-For most Akron households, **fixed-rate plans in the 6.99–7.99¢/kWh range** offer the best risk-adjusted savings against Ohio Edison's 9.95¢ PTC. At 7.49¢/kWh, a household using 1,000 kWh/month saves roughly **$25/month** — $300 per year — with zero weather risk.
+Check how many billing months the supplier guarantees its rate and when the utility benchmark expires. Use only the months covered by both prices when comparing energy charges.
 
 Key terms to evaluate on any fixed-rate offer:
 
@@ -73,19 +73,19 @@ Even with the green premium, many renewable plans still beat Ohio Edison's 9.95�
 
 ---
 
-## Typical Akron Electricity Savings Scenarios
+## How usage changes a three-month comparison
 
-Based on Ohio Edison's current 9.95¢ PTC, here's how savings stack up across common Akron household sizes:
+The [historical scenario calculator](/analytics) uses fictional rates. This example holds usage steady each month from January through March 2025. The fixed rate is 6.49¢/kWh for those three months. The fictional variable rates are 10.80¢, 10.45¢ and 7.20¢/kWh, respectively.
 
-| Monthly Usage | Ohio Edison Cost | Supplier @ 7.49¢ | Monthly Savings | Annual Savings |
-|---------------|-----------------|------------------|-----------------|----------------|
-| 700 kWh | $69.65 | $52.43 | **$17.22** | **$206** |
-| 900 kWh | $89.55 | $67.41 | **$22.14** | **$266** |
-| 1,000 kWh | $99.50 | $74.90 | **$24.60** | **$295** |
-| 1,200 kWh | $119.40 | $89.88 | **$29.52** | **$354** |
-| 1,500 kWh | $149.25 | $112.35 | **$36.90** | **$443** |
+For each monthly usage level, the amounts below cover all three months.
 
-*Generation costs only. Does not include Ohio Edison delivery/distribution charges (~5–7¢/kWh additional), which remain constant regardless of supplier.*
+- At **700 kWh/month**, $136.29 fixed and $199.15 variable, a $62.86 difference.
+- At **900 kWh/month**, $175.23 fixed and $256.05 variable, an $80.82 difference.
+- At **1,000 kWh/month**, $194.70 fixed and $284.50 variable, an $89.80 difference.
+- At **1,200 kWh/month**, $233.64 fixed and $341.40 variable, a $107.76 difference.
+- At **1,500 kWh/month**, $292.05 fixed and $426.75 variable, a $134.70 difference.
+
+The fixed option costs less at each usage level before fees, taxes and delivery. Its renewal rate is unknown for the remaining nine months, so the example cannot price a full year.
 
 ---
 
@@ -97,7 +97,7 @@ Akron isn't monolithic — usage patterns vary significantly across Summit Count
 Dense housing, many apartments and row houses. Average monthly usage tends toward the lower end (800–950 kWh). Fixed-term plans are popular because tenants prefer predictable monthly costs.
 
 ### Stow, Tallmadge, and Green
-Suburban single-family homes, higher square footage, more HVAC load. Average usage typically 1,000–1,200 kWh/month. Annual savings potential at target supplier rates: $300–$430/year.
+Suburban single-family homes, higher square footage, more HVAC load. Average usage typically 1,000–1,200 kWh/month. Use your own monthly kWh in the three-month example above.
 
 ### Cuyahoga Falls
 One of Summit County's larger suburbs, with a mix of older and newer housing. Usage patterns mirror the county average. Strong candidate for 12-month fixed-rate offers.
@@ -198,7 +198,7 @@ The cheapest available rates in Ohio Edison territory fluctuate with market cond
 Yes. Akron and most of Summit County are served by Ohio Edison (a FirstEnergy subsidiary) for electricity delivery. Generation is deregulated, meaning you can choose a competitive supplier.
 
 **How much can an Akron household save by switching electricity suppliers?**
-At a 2¢/kWh spread against Ohio Edison's ~9.95¢ PTC, a household using 1,000 kWh/month saves approximately $240–$300 per year. Larger homes with higher usage save proportionally more.
+Use the kWh from your bill and prices that cover the same dates. In the fictional January–March example above, the fixed option costs $89.80 less for energy at 1,000 kWh each month. For an actual switch, include any monthly and exit fees before comparing totals.
 
 **Are there green energy plans available in Akron?**
 Yes. Multiple suppliers in Ohio Edison territory offer renewable-backed plans, typically at a 0.5–1.5¢/kWh premium over conventional rates. Many still beat the Ohio Edison default.

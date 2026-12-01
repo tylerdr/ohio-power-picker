@@ -11,7 +11,7 @@ Like every Ohio utility under PUCO's framework, Ohio Edison separates supply fro
 
 This guide breaks down how Parma electricity rates work in 2026, what Ohio Edison's benchmark rate currently is, and what types of supplier plans make sense for Cuyahoga County households.
 
-[Compare current plans in Ohio Edison territory →](/compare?utility=ohio-edison)
+[Compare the archived Ohio Edison supplier snapshot →](/compare?utility=ohio-edison)
 
 ---
 
@@ -38,7 +38,7 @@ Parma's housing stock is predominantly **1950s–1970s single-family ranch homes
 - **Average household usage:** 900–1,050 kWh/month
 - **Winter peak months:** December through February regularly push to 1,100–1,300 kWh/month
 - **Summer peak months:** July–August add meaningful cooling load, often 15–20% above the annual average
-- **Potential annual savings:** At a 2.0¢/kWh improvement over the PTC, a 1,000 kWh household saves ~$240/year
+- **Which bills to use:** Match each month’s kWh to a supplier rate and benchmark that both cover that month.
 
 Ohio Edison territory spans a population-dense corridor from Youngstown through Akron and Cleveland, which drives competitive supplier activity. At any given time, you'll find **80–110 residential plans** available in Ohio Edison territory on the PUCO Apples-to-Apples chart. The northeast Ohio market is active enough to find genuine savings — if you compare carefully.
 
@@ -46,9 +46,9 @@ Ohio Edison territory spans a population-dense corridor from Youngstown through 
 
 ## Best Supplier Plans for Parma in 2026
 
-### Fixed-rate plans: the smart default for most Parma households
+### What a twelve-month comparison assumes
 
-For a Parma household trying to control costs with minimal hassle, **fixed-rate plans in the 7.0–8.5¢/kWh range** represent the core value play. A 12-month fixed plan at 7.49¢/kWh saves roughly **$25/month** against Ohio Edison's 9.95¢ PTC on a 1,000 kWh bill — $300 per year with zero exposure to rate spikes.
+Consider a **hypothetical 12-month fixed plan** at 7.49¢/kWh. In one 1,000 kWh month, its $74.90 energy charge is $24.60 below a benchmark of 9.95¢/kWh. The difference would reach $295.20 before fees only if both rates applied for all twelve months and usage stayed at 1,000 kWh each month. Check the benchmark’s effective dates separately from the fixed contract term.
 
 When evaluating fixed-rate offers, watch these terms:
 
@@ -142,11 +142,11 @@ The PUCO Apples-to-Apples chart is a standardized comparison tool that shows res
 
 ## Bottom Line for Parma, Ohio
 
-Parma households have a clear path to lower electricity costs in 2026: compare against Ohio Edison's ~9.95¢/kWh PTC, pick a fixed-rate plan in the 7.0–8.5¢/kWh range, understand the terms, and enroll. Most households can save **$200–$350/year** without any change to their service.
+For a shorter term, the fictional January–March 2025 example models 1,000 kWh per month. The fixed rate of 6.49¢/kWh totals **$194.70** and the variable rates total **$284.50**. That **$89.80** difference covers three months of energy charges before fees, delivery and taxes. Without a fixed renewal rate, the remaining nine months cannot be compared. [Try the three-month comparison](/analytics).
 
-The PUCO Apples-to-Apples chart and our local comparison tool both show current Ohio Edison territory offers. The switch takes 1–2 billing cycles and doesn't require a service call.
+Our local comparison uses the March 15, 2026 supplier snapshot. For a decision today, check the current supplier disclosure and the effective dates of the benchmark on your bill.
 
-[See current Ohio Edison rates for Parma →](/compare?utility=ohio-edison)
+[Compare the archived Ohio Edison rates for Parma →](/compare?utility=ohio-edison)
 
 ---
 
