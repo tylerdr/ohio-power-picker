@@ -25,3 +25,9 @@ An example page produced 20 attributable qualifying inquiries during October. Fi
 
 - **Baseline unavailable** — agree how to capture the referral source and confirm delivery before evaluating an embedded comparison.
 - **Baseline available** — record the rate and cohort size. Agree what improvement and delivery cost would justify a small comparison test. Use the same definitions and allow the same time for delivery when comparing cohorts.
+
+## Decide whether a separate assessment would help
+
+For an internal review, keep the territory, referral page, inquiry dates and delivery cutoff together. If the baseline is available, record B out of A alongside the percentage. If it is unavailable, record which count, source or delivery match is missing. The [free fictional decision memo](https://ohioelectricityrates.com/referral-decision-sample.md) shows how a broker can use a measured baseline and still defer a change to the page.
+
+An independent assessment of one territory, page and reporting period is proposed at **$500 once**. If your brokerage is weighing that expense, use the [offline broker decision worksheet](https://ohioelectricityrates.com/broker-price-intent.md) to record Yes, Conditional or No, including whether a memo documenting only the evidence gaps would be worth the price. If you first saw the offer here, you can enter “referral measurement worksheet” as the discovery source. Keep the completed copy with your brokerage.
