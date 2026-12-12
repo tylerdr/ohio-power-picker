@@ -23,10 +23,16 @@ export default function BrokerReconciliation({ searchParams }: { searchParams: {
         <p className="text-sm text-ink/70">{revision === 'initial' ? 'Initial' : 'Corrected'} disposition export · October 31 cutoff</p>
         <h2 id="renewal-decision" className="mt-2 text-2xl font-semibold">{r.verdict}</h2>
         <p className="mt-3"><strong>{r.met} of {r.total} documented on time.</strong> The target is {r.required} of {r.total} ({r.scope.requiredPercent}%). With {r.open} unresolved, the highest possible count is {r.upper}.</p>
+        {r.needed > 0 && <p className="mt-2 text-sm">The desk would need evidence for {r.needed} more on-time completions to reach the target.</p>}
         <p className="mt-2 text-sm">An item counts once when its final completion has a dated record reference within the cycle. The broker retains the renewal decision.</p>
-        <Button asChild variant="outline" className="mt-4"><a href={'/broker-reconciliation/report?revision=' + revision} download>Download decision and exception register</a></Button>
+        <Button asChild variant="outline" className="mt-4 h-auto min-h-10 max-w-full whitespace-normal py-2 text-center"><a href={'/broker-reconciliation/report?revision=' + revision} download>Download decision and exception register</a></Button>
       </section>
-      {r.corrections.length > 0 && <section className="mt-8"><h2 className="text-xl font-semibold">What the file owners corrected</h2><ul className="mt-2 list-disc space-y-1 pl-5">{r.corrections.map(c => <li key={c}>{c}</li>)}</ul></section>}
+      {r.corrections.length > 0 && <section className="mt-8"><h2 className="text-xl font-semibold">What the file owners corrected</h2><ul className="mt-2 divide-y divide-ink/15">{r.corrections.map(c => <li key={c.item} className="py-3">
+        <h3 className="font-semibold">{c.item} · {c.priorFinding} → {c.revisedFinding}</h3>
+        <p className="text-sm">{c.explanation}</p>
+        <p className="mt-1 text-sm text-ink/75">Initial export: {c.priorEvidence.map(e => e.data.item + ' · ' + evidenceText(e)).join(' / ')}</p>
+        <p className="text-sm text-ink/75">Corrected export: {c.revisedEvidence.map(e => e.data.item + ' · ' + evidenceText(e)).join(' / ')}</p>
+      </li>)}</ul></section>}
       <section className="mt-8">
         <h2 className="text-xl font-semibold">Trace each finding</h2>
         <p className="mt-2">Row numbers identify entries in the original files. An unmatched ID keeps its own entry until both owners confirm the match.</p>

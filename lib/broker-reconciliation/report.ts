@@ -9,7 +9,18 @@ export function isRevision(value: unknown): value is Revision {
 }
 export function review(revision: Revision) {
   const file = revision === 'initial' ? initial : corrected;
-  return { scope, revision, corrections: revision === 'corrected' ? corrected.corrections : [], ...reconcile(scope, file) };
+  const result = reconcile(scope, file);
+  const before = reconcile(scope, initial);
+  const corrections = revision === 'corrected' ? corrected.corrections.map(receipt => {
+    const prior = before.rows.find(row => row.item === receipt.item)!;
+    const revised = result.rows.find(row => row.item === receipt.item)!;
+    return {
+      ...receipt, priorFinding: prior.issue, revisedFinding: revised.issue,
+      priorEvidence: receipt.priorRows.map(row => ({ row, data: initial.rows[row - 1] })),
+      revisedEvidence: receipt.revisedRows.map(row => ({ row, data: corrected.rows[row - 1] })),
+    };
+  }) : [];
+  return { scope, revision, corrections, needed: Math.max(0, result.required - result.met), ...result };
 }
 export function evidenceText(entry: {row: number; data: {status: string; date: string; evidence: string}}) {
   return 'Row ' + entry.row + ' · ' + entry.data.status + ' · ' + entry.data.date + ' · ' + (entry.data.evidence || 'reference missing');
@@ -29,7 +40,13 @@ export function renderReport(revision: Revision) {
       row.dispositions.map(evidenceText).join('\n') || 'No matching disposition.',
       row.action, ''
     ].join('\n')),
-    '## Recorded corrections', ...(r.corrections.length ? r.corrections : ['Initial export.']), '',
+    '## Correction register',
+    ...(r.corrections.length ? r.corrections.map(c => [
+      c.item + ' — ' + c.priorFinding + ' → ' + c.revisedFinding,
+      'Original dispositions-initial.json: ' + c.priorEvidence.map(e => e.data.item + ' · ' + evidenceText(e)).join(' / '),
+      'Revised dispositions-corrected.json: ' + c.revisedEvidence.map(e => e.data.item + ' · ' + evidenceText(e)).join(' / '),
+      c.explanation, ''
+    ].join('\n')) : ['Initial export. ' + r.needed + ' additional documented completions needed for the criterion.']), '',
     '## Unmatched disposition rows',
     ...r.orphans.map(o => o.item + ' · rows ' + o.rows.join(', ') + '. Excluded. Both file owners must establish the correct match.'),
     ...(r.orphans.length ? [] : ['None.']), '',

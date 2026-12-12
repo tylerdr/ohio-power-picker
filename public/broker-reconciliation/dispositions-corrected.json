@@ -51,8 +51,36 @@
     }
   ],
   "corrections": [
-    "DEMO-04: the desk supplied LOG-04 for initial row 4.",
-    "DEMO-05: the desk withdrew the conflicting decline at initial row 6 and retained the documented completion at row 5.",
-    "DEMO-06: the scope and desk owners matched the mistyped DEMO-60 at initial row 7 to DEMO-06. The corrected row carries LOG-06."
+    {
+      "item": "DEMO-04",
+      "priorRows": [
+        4
+      ],
+      "revisedRows": [
+        4
+      ],
+      "explanation": "DEMO-04: the desk supplied LOG-04 for initial row 4."
+    },
+    {
+      "item": "DEMO-05",
+      "priorRows": [
+        5,
+        6
+      ],
+      "revisedRows": [
+        5
+      ],
+      "explanation": "DEMO-05: the desk withdrew the conflicting decline at initial row 6 and retained the documented completion at row 5."
+    },
+    {
+      "item": "DEMO-06",
+      "priorRows": [
+        7
+      ],
+      "revisedRows": [
+        6
+      ],
+      "explanation": "DEMO-06: the scope and desk owners matched the mistyped DEMO-60 at initial row 7 to DEMO-06. The corrected row carries LOG-06."
+    }
   ]
 }
