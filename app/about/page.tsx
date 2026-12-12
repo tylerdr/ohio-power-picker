@@ -75,16 +75,30 @@ export default function AboutPage({
           </div>
           <p className="mt-6 text-sm text-ink/70">Explore how monthly fees, introductory rates and contract terms change costs using wholly fictional examples.</p>
           <Button asChild variant="outline" className="mt-3"><Link href="/comparison-lab">Open the free fictional comparison lab</Link></Button>
+        </div>
+      </section>
+      <section aria-labelledby="broker-tools" className="px-5 pt-10 md:px-10">
+        <div className="mx-auto max-w-6xl rounded-3xl border border-white/60 bg-white/70 p-8 shadow-card backdrop-blur">
+          <h2 id="broker-tools" className="scroll-mt-24 text-xl font-semibold text-ink" style={{ fontFamily: 'var(--font-fraunces), serif' }}>
+            Broker referral tools
+          </h2>
+          <h3 className="mt-5 text-lg font-semibold text-ink">Which source produced more eligible commercial inquiries?</h3>
+          <p className="mt-2 text-sm text-ink/70">Use the free workbook in Excel or LibreOffice to compare two sources of Ohio Edison commercial electricity inquiries. Enter aggregate counts privately and see whether calls with unknown sources could change the result.</p>
+          <div className="mt-3 flex flex-wrap gap-3">
+            <Button asChild variant="outline" className="h-auto min-h-10 max-w-full whitespace-normal py-2 text-center"><a href="/electric-referral-review.xlsx" download>Download the source comparison workbook</a></Button>
+            <Button asChild variant="link" className="h-auto min-h-10 max-w-full whitespace-normal py-2 text-center"><a href="/commercial-referral-example.pdf">See the fictional before-and-after example (PDF)</a></Button>
+          </div>
           <div className="mt-6 border-t pt-4">
-            <p className="text-sm text-ink/70">For brokers evaluating a comparison or referral page, use the worksheet to check whether you can measure completed analyses from the same group of inquiries.</p>
-            <Button asChild variant="outline" className="mt-3"><a href="/referral-measurement-worksheet.md" download>Download the referral measurement worksheet</a></Button>
+            <h3 className="text-lg font-semibold text-ink">Can you measure completed analyses from a referral page?</h3>
+            <p className="mt-2 text-sm text-ink/70">Use the worksheet to check how many qualifying inquiries received a completed analysis by your cutoff.</p>
+            <Button asChild variant="outline" className="mt-3 h-auto min-h-10 max-w-full whitespace-normal py-2 text-center"><a href="/referral-measurement-worksheet.md" download>Download the referral measurement worksheet</a></Button>
           </div>
           <div className="mt-6 border-t pt-4">
             <h3 id="broker-price-intent" className="scroll-mt-24 text-lg font-semibold text-ink">Would your brokerage pay $500 for a referral-page assessment?</h3>
             <p className="mt-2 text-sm text-ink/70">Comparison notes are free. The proposed one-time assessment would review one referral page in one Ohio utility territory over one reporting period. Read the fictional memo, then use the offline worksheet to decide whether a report documenting missing evidence would be worth $500 to your brokerage.</p>
             <div className="mt-3 flex flex-wrap gap-3">
-              <Button asChild variant="outline"><a href="/referral-decision-sample.md" download>Download a fictional assessment</a></Button>
-              <Button asChild variant="outline"><a href="/broker-price-intent.md" download>Download the broker decision worksheet</a></Button>
+              <Button asChild variant="outline" className="h-auto min-h-10 max-w-full whitespace-normal py-2 text-center"><a href="/referral-decision-sample.md" download>Download a fictional assessment</a></Button>
+              <Button asChild variant="outline" className="h-auto min-h-10 max-w-full whitespace-normal py-2 text-center"><a href="/broker-price-intent.md" download>Download the broker decision worksheet</a></Button>
             </div>
           </div>
         </div>
