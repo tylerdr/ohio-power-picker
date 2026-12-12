@@ -47,3 +47,22 @@ test('missed target and cutoff equality are handled independently', () => {
   assert.equal(reconcile(scope,{rows}).rows[0].status,'met');
   assert.match(reconcile({...scope,requiredPercent:90},{rows}).verdict,/falls short/);
 });
+
+test('every correction receipt resolves to the claimed original and revised row identities', () => {
+  const old = reconcile(scope, initial);
+  const revised = reconcile(scope, corrected);
+  for (const receipt of corrected.corrections) {
+    const priorKeys = receipt.priorRows.map(row => initial.rows[row - 1].item);
+    const newKeys = receipt.revisedRows.map(row => corrected.rows[row - 1].item);
+    assert.ok(priorKeys.length > 0);
+    assert.ok(newKeys.length > 0 && newKeys.every(key => key === receipt.item));
+    const oldItem = old.rows.find(row => row.item === receipt.item);
+    if (oldItem.dispositions.length) {
+      assert.deepEqual(receipt.priorRows, oldItem.dispositions.map(entry => entry.row));
+    } else {
+      assert.ok(old.orphans.some(entry => entry.item === priorKeys[0] && entry.rows.includes(receipt.priorRows[0])));
+    }
+    assert.equal(oldItem.status, 'unresolved');
+    assert.equal(revised.rows.find(row => row.item === receipt.item).status, 'met');
+  }
+});
