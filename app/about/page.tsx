@@ -82,6 +82,9 @@ export default function AboutPage({
           <h2 id="broker-tools" className="scroll-mt-24 text-xl font-semibold text-ink" style={{ fontFamily: 'var(--font-fraunces), serif' }}>
             Broker referral tools
           </h2>
+          <h3 className="mt-5 text-lg font-semibold text-ink">Did the commercial service desk meet its renewal target?</h3>
+          <p className="mt-2 text-sm text-ink/70">Trace a fictional desk’s disputed outcomes to their source rows, inspect the corrections and download the decision record.</p>
+          <Button asChild variant="outline" className="mt-3"><Link href="/broker-reconciliation">Open the renewal review</Link></Button>
           <h3 className="mt-5 text-lg font-semibold text-ink">Which source produced more eligible commercial inquiries?</h3>
           <p className="mt-2 text-sm text-ink/70">Use the free workbook in Excel or LibreOffice to compare two sources of Ohio Edison commercial electricity inquiries. Enter aggregate counts privately and see whether calls with unknown sources could change the result.</p>
           <div className="mt-3 flex flex-wrap gap-3">

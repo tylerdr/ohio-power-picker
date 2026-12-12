@@ -1,0 +1,59 @@
+{
+  "revision": "initial",
+  "rows": [
+    {
+      "item": "DEMO-01",
+      "status": "completed",
+      "date": "2026-10-27",
+      "evidence": "LOG-01"
+    },
+    {
+      "item": "DEMO-02",
+      "status": "completed",
+      "date": "2026-10-27",
+      "evidence": "LOG-02"
+    },
+    {
+      "item": "DEMO-03",
+      "status": "completed",
+      "date": "2026-10-27",
+      "evidence": "LOG-03"
+    },
+    {
+      "item": "DEMO-04",
+      "status": "completed",
+      "date": "2026-10-27",
+      "evidence": ""
+    },
+    {
+      "item": "DEMO-05",
+      "status": "completed",
+      "date": "2026-10-27",
+      "evidence": "LOG-05"
+    },
+    {
+      "item": "DEMO-05",
+      "status": "declined",
+      "date": "2026-10-27",
+      "evidence": "LOG-05"
+    },
+    {
+      "item": "DEMO-60",
+      "status": "completed",
+      "date": "2026-10-27",
+      "evidence": "LOG-60"
+    },
+    {
+      "item": "DEMO-07",
+      "status": "completed",
+      "date": "2026-11-02",
+      "evidence": "LOG-07"
+    },
+    {
+      "item": "DEMO-08",
+      "status": "declined",
+      "date": "2026-10-27",
+      "evidence": "LOG-08"
+    }
+  ]
+}

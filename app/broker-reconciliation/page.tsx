@@ -1,0 +1,44 @@
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { Button } from '@/components/ui/button';
+import { evidenceText, isRevision, review } from '@/lib/broker-reconciliation/report';
+
+export const metadata = { title: 'Service desk renewal review | Ohio Power Picker' };
+
+export default function BrokerReconciliation({ searchParams }: { searchParams: { revision?: string | string[] } }) {
+  const revision = searchParams.revision ?? 'initial';
+  if (!isRevision(revision)) notFound();
+  const r = review(revision);
+  return (
+    <main className="mx-auto max-w-5xl px-5 py-10 text-ink md:px-10">
+      <Link className="text-sm text-sea underline" href="/about#broker-tools">Back to broker tools</Link>
+      <h1 className="mt-5 font-serif text-4xl">Service desk renewal review</h1>
+      <p className="mt-3 max-w-3xl">A fictional broker is deciding whether a contracted desk met its October 2026 service target. Compare the agreed work list with the desk’s final outcomes. All records in this example are invented.</p>
+      <nav aria-label="Export revision" className="my-6 flex flex-wrap gap-3">
+        {(['initial', 'corrected'] as const).map(id => <Button asChild key={id} variant={id === revision ? 'default' : 'outline'}>
+          <Link href={'/broker-reconciliation?revision=' + id} aria-current={id === revision ? 'page' : undefined}>{id === 'initial' ? 'Initial export' : 'Corrected export'}</Link>
+        </Button>)}
+      </nav>
+      <section className="rounded-2xl border border-ink/15 bg-white p-6" aria-labelledby="renewal-decision">
+        <p className="text-sm text-ink/70">{revision === 'initial' ? 'Initial' : 'Corrected'} disposition export · October 31 cutoff</p>
+        <h2 id="renewal-decision" className="mt-2 text-2xl font-semibold">{r.verdict}</h2>
+        <p className="mt-3"><strong>{r.met} of {r.total} documented on time.</strong> The target is {r.required} of {r.total} ({r.scope.requiredPercent}%). With {r.open} unresolved, the highest possible count is {r.upper}.</p>
+        <p className="mt-2 text-sm">An item counts once when its final completion has a dated record reference within the cycle. The broker retains the renewal decision.</p>
+        <Button asChild variant="outline" className="mt-4"><a href={'/broker-reconciliation/report?revision=' + revision} download>Download decision and exception register</a></Button>
+      </section>
+      {r.corrections.length > 0 && <section className="mt-8"><h2 className="text-xl font-semibold">What the file owners corrected</h2><ul className="mt-2 list-disc space-y-1 pl-5">{r.corrections.map(c => <li key={c}>{c}</li>)}</ul></section>}
+      <section className="mt-8">
+        <h2 className="text-xl font-semibold">Trace each finding</h2>
+        <p className="mt-2">Row numbers identify entries in the original files. An unmatched ID keeps its own entry until both owners confirm the match.</p>
+        <p className="my-3 flex flex-wrap gap-4 text-sea underline"><a download href="/broker-reconciliation/scope.json">Download scope file</a><a download href={'/broker-reconciliation/dispositions-' + revision + '.json'}>Download disposition file</a></p>
+        <ul className="divide-y divide-ink/15">{r.rows.map(row => <li key={row.item} className="py-3">
+          <h3 className="font-semibold">{row.item} · {row.issue}</h3>
+          <p className="text-sm">Scope row {row.sourceRows.join(', ')}. {row.dispositions.map(evidenceText).join(' / ') || 'No matching disposition.'}</p>
+          <p className="mt-1 text-sm text-ink/75">{row.action}</p>
+        </li>)}</ul>
+        <h3 className="mt-4 font-semibold">Unmatched disposition rows</h3>
+        {r.orphans.length ? r.orphans.map(o => <p key={o.item}>{o.item} · disposition row {o.rows.join(', ')}. Excluded from the count. Both file owners must establish the correct match.</p>) : <p>None.</p>}
+      </section>
+    </main>
+  );
+}
