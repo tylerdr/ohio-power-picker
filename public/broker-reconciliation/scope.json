@@ -1,0 +1,34 @@
+{
+  "example": "Fictional commercial service desk",
+  "cycle": "October 2026",
+  "cutoff": "2026-10-31",
+  "requiredPercent": 75,
+  "expectedUnique": 8,
+  "rows": [
+    {
+      "item": "DEMO-01"
+    },
+    {
+      "item": "DEMO-02"
+    },
+    {
+      "item": "DEMO-03"
+    },
+    {
+      "item": "DEMO-04"
+    },
+    {
+      "item": "DEMO-05"
+    },
+    {
+      "item": "DEMO-06"
+    },
+    {
+      "item": "DEMO-07"
+    },
+    {
+      "item": "DEMO-08"
+    }
+  ],
+  "start": "2026-10-01"
+}

@@ -1,0 +1,58 @@
+{
+  "revision": "corrected",
+  "rows": [
+    {
+      "item": "DEMO-01",
+      "status": "completed",
+      "date": "2026-10-27",
+      "evidence": "LOG-01"
+    },
+    {
+      "item": "DEMO-02",
+      "status": "completed",
+      "date": "2026-10-27",
+      "evidence": "LOG-02"
+    },
+    {
+      "item": "DEMO-03",
+      "status": "completed",
+      "date": "2026-10-27",
+      "evidence": "LOG-03"
+    },
+    {
+      "item": "DEMO-04",
+      "status": "completed",
+      "date": "2026-10-27",
+      "evidence": "LOG-04"
+    },
+    {
+      "item": "DEMO-05",
+      "status": "completed",
+      "date": "2026-10-27",
+      "evidence": "LOG-05"
+    },
+    {
+      "item": "DEMO-06",
+      "status": "completed",
+      "date": "2026-10-27",
+      "evidence": "LOG-06"
+    },
+    {
+      "item": "DEMO-07",
+      "status": "completed",
+      "date": "2026-11-02",
+      "evidence": "LOG-07"
+    },
+    {
+      "item": "DEMO-08",
+      "status": "declined",
+      "date": "2026-10-27",
+      "evidence": "LOG-08"
+    }
+  ],
+  "corrections": [
+    "DEMO-04: the desk supplied LOG-04 for initial row 4.",
+    "DEMO-05: the desk withdrew the conflicting decline at initial row 6 and retained the documented completion at row 5.",
+    "DEMO-06: the scope and desk owners matched the mistyped DEMO-60 at initial row 7 to DEMO-06. The corrected row carries LOG-06."
+  ]
+}
