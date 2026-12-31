@@ -153,6 +153,8 @@ test('the decision worksheet labels the source dates and limits from the publish
   assert.ok(worksheet.includes(`fictional decision date, **${evidence.reviewDate}**`));
   assert.ok(result.cohort.available);
   assert.ok(worksheet.includes(`${cohort.deliveredAnalyses} of ${cohort.attributedInquiries}`));
+  assert.ok(worksheet.includes(`${result.cohort.ratePercent}%`));
+  assert.ok(worksheet.includes(`${cohort.unattributedInquiries} additional inquiries have no confirmed referral source`));
   assert.equal(result.evidence.manualReady, false);
   assert.equal(result.evidence.currentReady, false);
   assert.match(worksheet, /full-October price and total cost unresolved/);
