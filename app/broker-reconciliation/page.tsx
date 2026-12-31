@@ -3,7 +3,10 @@ import { notFound } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import { evidenceText, isRevision, review } from '@/lib/broker-reconciliation/report';
 
-export const metadata = { title: 'Service desk renewal review | Ohio Power Picker' };
+export const metadata = {
+  title: 'Service desk renewal review | Ohio Power Picker',
+  description: 'Reconcile a fictional supplier’s October service statement against a broker’s work list. Trace disputed jobs to their source rows and check the renewal target.',
+};
 
 export default function BrokerReconciliation({ searchParams }: { searchParams: { revision?: string | string[] } }) {
   const revision = searchParams.revision ?? 'initial';
@@ -13,7 +16,7 @@ export default function BrokerReconciliation({ searchParams }: { searchParams: {
     <main className="mx-auto max-w-5xl px-5 py-10 text-ink md:px-10">
       <Link className="text-sm text-sea underline" href="/about#broker-tools">Back to broker tools</Link>
       <h1 className="mt-5 font-serif text-4xl">Service desk renewal review</h1>
-      <p className="mt-3 max-w-3xl">A fictional broker is deciding whether a contracted desk met its October 2026 service target. Compare the agreed work list with the desk’s final outcomes. All records in this example are invented.</p>
+      <p className="mt-3 max-w-3xl">A broker is checking whether a contracted service desk met its October 2026 renewal target. Match the jobs on the supplier’s service statement to the agreed work list, then use the corrected export to resolve disputed entries. All records are fictional.</p>
       <nav aria-label="Export revision" className="my-6 flex flex-wrap gap-3">
         {(['initial', 'corrected'] as const).map(id => <Button asChild key={id} variant={id === revision ? 'default' : 'outline'}>
           <Link href={'/broker-reconciliation?revision=' + id} aria-current={id === revision ? 'page' : undefined}>{id === 'initial' ? 'Initial export' : 'Corrected export'}</Link>
