@@ -3,6 +3,7 @@ import { test } from 'node:test';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { load as parseHtml } from 'cheerio';
 import ts from 'typescript';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
@@ -32,6 +33,18 @@ function load(file) {
   return module.exports;
 }
 const Page = load('app/about/page.tsx').default;
+
+test('broker tools and the sitemap lead to the same free statement review', () => {
+  const $ = parseHtml(renderToStaticMarkup(React.createElement(Page, {})));
+  const path = '/broker-reconciliation';
+  const link = $('section[aria-labelledby="broker-tools"] a').filter((_, a) => $(a).attr('href') === path);
+  assert.equal(link.length, 1);
+  assert.match(link.text(), /statement/i);
+
+  const canonical = 'https://ohioelectricityrates.com' + path;
+  const urls = load('app/sitemap.ts').default().map(entry => entry.url);
+  assert.deepEqual(urls.filter(url => new URL(url).pathname.startsWith(path)), [canonical]);
+});
 
 test('About identifies archived supplier provenance and static benchmarks without relying on footer', () => {
   const html = renderToStaticMarkup(React.createElement(Page, {}));
